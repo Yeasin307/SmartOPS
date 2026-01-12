@@ -1,0 +1,64 @@
+{
+    "success": true,
+    "data": {
+        "guid": "04c6f6be-7d6e-4dea-a1cd-6466a7883ac5",
+        "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+        "code": "SLA-00003",
+        "agreementSigned": true,
+        "termName": "1st",
+        "termDescription": "Trying to renegotiate renewal still as of Feb '24.  Board has revised contract but not signing - agreed to pay increased rate of $3.50 per suite starting in April '24",
+        "slaSignedDate": "2018-08-01T00:00:00",
+        "termLength": 36,
+        "slaExpiryDate": "2021-07-30T00:00:00",
+        "tasks": [
+            {
+                "taskDescription": "Support Agreement Renewal is due on 03/12/2021 00:00:00",
+                "project": {
+                    "guid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+                    "projectNumber": "17001001",
+                    "communityName": "Ten York",
+                    "stage": "In_Service"
+                },
+                "subTasks": [],
+                "manuallyAssigned": false,
+                "priority": "Medium",
+                "progress": 30,
+                "taskType": "SLA_TASK",
+                "notifiedOwnerAt": null,
+                "isActive": true,
+                "updatedByUser": {
+                    "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                    "name": "Giulio De Gasperis"
+                },
+                "updatedAt": "2024-06-17T17:30:20.858903+00:00",
+                "guid": "3de57d77-e904-4dca-a646-4997d2b0b415",
+                "taskNumber": "17001001-103",
+                "taskName": "Support Agreement Renewal",
+                "dueDate": "2021-03-12",
+                "deadline": "2021-07-29",
+                "assignedUser": {
+                    "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                    "name": "Giulio De Gasperis"
+                },
+                "status": "NOT_STARTED"
+            }
+        ],
+        "isActive": true,
+        "createdAt": "2024-02-27T21:29:07.962847+00:00",
+        "updatedAt": "2024-06-17T17:30:20.955373+00:00",
+        "createdByUser": {
+            "email": "giulio@smart-one.ca",
+            "designation": "COO",
+            "isActive": true,
+            "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+            "name": "Giulio De Gasperis"
+        },
+        "updatedByUser": {
+            "email": "giulio@smart-one.ca",
+            "designation": "COO",
+            "isActive": true,
+            "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+            "name": "Giulio De Gasperis"
+        }
+    }
+}

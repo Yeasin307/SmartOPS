@@ -1,0 +1,50 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "fde0ac9e-21aa-40c6-990e-1b8c25bb9a36",
+            "notificationType": "MentionedInComment",
+            "message": "You are mentioned in a comment by Sirajum Parvez on task <span style='color:blue'>Review project, milestones. Assign Team</span>",
+            "url": "/pm/project/73f0bfd1-fa97-4ebf-9307-5dfd526eaeb9/show/?__ref_task=1a987a39-3773-4c63-b211-522cc3ff7a2a&task_type=PROJECT_TASK",
+            "isRead": false,
+            "isStarred": false,
+            "createdAt": "2025-10-02T20:00:16.344097+00:00"
+        },
+        {
+            "guid": "4edf07c7-29be-4d31-be93-fbcce14e0217",
+            "notificationType": "MentionedInComment",
+            "message": "You are mentioned in a comment by Sirajum Parvez on task <span style='color:blue'>Add project to Expensify</span>",
+            "url": "/pm/project/73f0bfd1-fa97-4ebf-9307-5dfd526eaeb9/show/?__ref_task=e9c95a77-39dc-470d-893b-8097bd19223e&task_type=PROJECT_TASK",
+            "isRead": false,
+            "isStarred": false,
+            "createdAt": "2025-09-24T18:00:51.295987+00:00"
+        },
+        {
+            "guid": "7ced3719-6ca9-4870-ad58-58eb3cf43153",
+            "notificationType": "MentionedInComment",
+            "message": "You are mentioned in a comment by Sirajum Parvez on task <span style='color:blue'>Review project, milestones. Assign Team</span>",
+            "url": "/pm/project/73f0bfd1-fa97-4ebf-9307-5dfd526eaeb9/show/?__ref_task=1a987a39-3773-4c63-b211-522cc3ff7a2a&task_type=PROJECT_TASK",
+            "isRead": false,
+            "isStarred": false,
+            "createdAt": "2025-09-24T17:58:44.814483+00:00"
+        },
+        {
+            "guid": "ffd1188d-a775-409b-832e-fcb1e51bf2f3",
+            "notificationType": "MentionedInComment",
+            "message": "You are mentioned in a comment by Sirajum Parvez on task <span style='color:blue'>Confirm Integrations</span>",
+            "url": "/pm/project/95b79c8a-3ed7-45a4-8676-81c734b8c0d3/show/?__ref_task=9aab37c9-e4e7-4a3a-8951-464013e511d6&task_type=PROJECT_TASK",
+            "isRead": true,
+            "isStarred": true,
+            "createdAt": "2025-01-24T00:46:20.788782+00:00"
+        },
+        {
+            "guid": "446e44bb-7430-4a42-a067-a90b8db28ea4",
+            "notificationType": "MentionedInComment",
+            "message": "You are mentioned in a comment by Sirajum Parvez on task <span style='color:blue'>Approve Mark-up drawings and Engineering Package</span>",
+            "url": "/pm/project/9b2baeb7-b65e-4876-b7a2-2ec6c68a87e5/show/?__ref_task=9b2baeb8-2c9f-4ff7-a3f6-6d1947bd44e5&task_type=PROJECT_TASK",
+            "isRead": true,
+            "isStarred": false,
+            "createdAt": "2024-08-27T04:36:53.515306+00:00"
+        }
+    ]
+}

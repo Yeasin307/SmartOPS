@@ -1,0 +1,38 @@
+{
+    "success": true,
+    "data": {
+        "guid": "9471d3f3-2c57-4c54-82d3-0c1fc0832706",
+        "type": "New Build",
+        "description": "Communities that are new construction. SmartONE has been involved during the design phase of the community",
+        "isActive": true,
+        "createdByUser": {
+            "email": "harris@smart-one.ca",
+            "designation": "Director of Engineering",
+            "isActive": true,
+            "createdAt": "2021-06-18T11:50:33+00:00",
+            "updatedAt": "2022-10-13T14:40:59+00:00",
+            "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+            "name": "Harris Siddiqui"
+        },
+        "updatedByUser": {
+            "email": "parvez@smart-one.ca",
+            "designation": "Admin",
+            "isActive": true,
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-10-13T12:19:15+00:00",
+            "updatedAt": "2023-11-02T17:59:00+00:00",
+            "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+            "name": "Sirajum Parvez"
+        },
+        "createdAt": "2021-09-20T17:28:01+00:00",
+        "updatedAt": "2023-11-02T18:09:32+00:00"
+    }
+}

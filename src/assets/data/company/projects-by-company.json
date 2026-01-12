@@ -1,0 +1,26 @@
+{
+    "success": true,
+    "data": [
+        {
+            "projectId": "97cd083b-2cbc-4018-9930-91e6b8448758",
+            "projectNumber": "22068001",
+            "constructionStartDate": "2025-12-01",
+            "firstOccupancyDate": "2028-06-01",
+            "stakeHolderType": "Construction Management"
+        },
+        {
+            "projectId": "95b79c0b-687b-4678-9b5d-1159ca46b6cf",
+            "projectNumber": "20029001",
+            "constructionStartDate": "2021-09-15",
+            "firstOccupancyDate": "2024-07-29",
+            "stakeHolderType": "Construction Management"
+        },
+        {
+            "projectId": "99406e4b-6b9e-486b-8897-d6e1953a21c7",
+            "projectNumber": "23080001",
+            "constructionStartDate": "2025-12-01",
+            "firstOccupancyDate": "2028-05-01",
+            "stakeHolderType": "Construction Management"
+        }
+    ]
+}

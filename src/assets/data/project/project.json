@@ -1,0 +1,85 @@
+{
+    "success": true,
+    "data": {
+        "projectType": {
+            "guid": "9471d3f3-2c57-4c54-82d3-0c1fc0832706",
+            "type": "New Build",
+            "description": "Communities that are new construction. SmartONE has been involved during the design phase of the community",
+            "isActive": true,
+            "createdAt": "2021-09-20T17:28:01+00:00",
+            "updatedAt": "2023-11-02T18:09:32+00:00"
+        },
+        "client": {
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "contacts": [],
+            "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+            "name": "Tridel",
+            "code": "C-001"
+        },
+        "developer": {
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "contacts": [],
+            "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+            "name": "Tridel",
+            "code": "C-001"
+        },
+        "telco": {
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "contacts": [],
+            "guid": "95487a46-b31b-4b7f-9e9f-7d486bbf550b",
+            "name": "Rogers",
+            "code": "O-002"
+        },
+        "projectInformation": {
+            "projectStartDate": "2018-01-01",
+            "propSignDate": "2017-12-31",
+            "constructionStartDate": "2016-01-16",
+            "firstOccupancyDate": "2018-08-01",
+            "finalOccupancyDate": "2019-08-14",
+            "stagedProjectStartDate": "2018-01-01",
+            "stagedConstructionStartDate": "2018-03-20",
+            "stagedFirstOccupancyDate": "2018-08-01",
+            "totalTowers": 1,
+            "totalUnits": 696,
+            "billableUnits": 696,
+            "defaultFirstOccupancy": false,
+            "defaultFinalOccupancy": false,
+            "lastModifiedHistory": {
+                "propSignDate": "2023-07-21T19:43:04+00:00",
+                "constructionStartDate": "2022-05-19T20:20:04+00:00",
+                "finalOccupancyDate": "2022-12-06T19:39:44+00:00"
+            }
+        },
+        "address": {
+            "addressLine1": "10 York St",
+            "city": "Toronto",
+            "state": "ON",
+            "zip": "M5J 0E1",
+            "country": "CA",
+            "fullAddress": "10 York St Toronto ON M5J 0E1 CA"
+        },
+        "propertyCategory": "Condo",
+        "externalApplicationReferences": [
+            {
+                "guid": "8f6566f1-28a1-49bb-a26d-9cfc269983c7",
+                "externalApplication": "Salesforce",
+                "referenceId": "006Dn000009BRJ9"
+            }
+        ],
+        "activeSla": false,
+        "sharepointLink": "https://smartonesolutionsca.sharepoint.com/sites/TenYorkResidencesInc",
+        "guid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+        "projectNumber": "17001001",
+        "communityName": "Ten York",
+        "stage": "In_Service"
+    }
+}

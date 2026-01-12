@@ -1,0 +1,3 @@
+types.map((type,index)=>{
+    <input type="checkbox" className="form-control" value={type.id} name="mandatory[]"></input>
+})

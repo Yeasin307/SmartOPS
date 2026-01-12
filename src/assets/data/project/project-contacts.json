@@ -1,0 +1,49 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "7ee4840c-3d7c-4820-8f85-566540e3d31c",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "contact": {
+                "guid": "95b98f26-d4fa-4b97-bbd5-c32b917fc6ad",
+                "name": "Marius Hirboca",
+                "title": "Project Lead",
+                "phone": "+1 416-580-6890",
+                "email": "mhirboca@tridel.com",
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "company": {
+                    "address": {
+                        "fullAddress": "    "
+                    },
+                    "isActive": true,
+                    "contacts": [
+                        null
+                    ],
+                    "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                    "name": "Tridel",
+                    "code": "C-001"
+                },
+                "createdAt": "2022-03-02T22:27:11+00:00",
+                "updatedAt": "2022-06-16T19:12:30+00:00"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "kiyan.jamal@smart-one.ca",
+                "isActive": false,
+                "guid": "96b7171a-fa42-4e96-be8f-174864f3cb87",
+                "name": "Kiyan Jamal"
+            },
+            "updatedByUser": {
+                "email": "kiyan.jamal@smart-one.ca",
+                "isActive": false,
+                "guid": "96b7171a-fa42-4e96-be8f-174864f3cb87",
+                "name": "Kiyan Jamal"
+            },
+            "createdAt": "2024-07-02T14:47:55.914363+00:00",
+            "updatedAt": "2024-07-02T14:47:55.914363+00:00"
+        }
+    ]
+}

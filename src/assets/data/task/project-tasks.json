@@ -1,0 +1,1466 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "96ed892a-c785-462d-918a-f29e89d837d9",
+            "taskNumber": "17001001-069",
+            "taskName": "Confirm Billing Milestone - Construction Start",
+            "taskAdminGuid": "9674da89-95da-4f32-bf4e-8a19746db6d9",
+            "dueDate": "2016-01-16",
+            "deadline": "2016-01-22",
+            "assignedUser": {
+                "guid": "96b7171a-fa42-4e96-be8f-174864f3cb87",
+                "name": "Kiyan Jamal"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "Low",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-cb29-4d3a-9e9b-2617950f0cef",
+            "taskNumber": "17001001-070",
+            "taskName": "Verify Billing Milestone - Construction Start",
+            "taskAdminGuid": "966ef049-78c6-4450-b08c-b47caa77e3af",
+            "dueDate": "2016-01-18",
+            "deadline": "2016-01-22",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-b932-4b90-b22a-23334f160733",
+            "taskNumber": "17001001-066",
+            "taskName": "Create Project SharePoint site",
+            "taskDescription": "This is new project, create the SharePoint Site for this project. \nOnce SharePoint site is created, add the link of the site to the home page of this project on the Tool.\n\nAdditional details about this project can be found on the project home page.",
+            "taskAdminGuid": "95f5d178-fdc5-49b7-a904-d50d65b0e1fb",
+            "dueDate": "2018-01-05",
+            "deadline": "2018-01-11",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-23d6-4640-9efd-4b3ddcea949c",
+            "taskNumber": "17001001-001",
+            "taskName": "Review project tasks and milestones",
+            "taskDescription": "Review all project milestone dates (Project Start, Proposal signed date, Construction Start, First Occupancy, Final Occupancy). If you do not have the confirmed dates, input your best estimates.\n\nReview to check all tasks of this project are in-line with the actual scenario. You can adjust each DEADLINE and DUE DATES as required.\n\nConfirm all tasks are applicable to this project. (For example, if Elevator Integration is not offered for this project, disable the task for “Elevator Integration”)\n\nAssign Project Team members to SmartOPS",
+            "taskAdminGuid": "95b5b833-b53b-4003-9140-a82cd5fc49c0",
+            "dueDate": "2018-01-07",
+            "deadline": "2018-01-31",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-beec-45f4-bc1c-49fabef399df",
+            "taskNumber": "17001001-067",
+            "taskName": "Confirm Billing Milestone - Initial Deposit",
+            "taskDescription": "Completing this task will confirm to Finance that they can send the bill for the initial deposit for this project. \nComplete this task only if you want Finance to send the initial deposit bill. \n\nDo NOT complete this task, if the project is not yet signed. Adjust DUE and DEADLINE dates for task to re-occur in your dashboard at a later date.",
+            "taskAdminGuid": "9674d8b4-2cb2-4add-9489-385faf0a8cdd",
+            "dueDate": "2018-01-10",
+            "deadline": "2018-01-16",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "notifiedOwnerAt": "2025-01-24 13:58:19",
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2584-4279-82e0-65d0dc462f9f",
+            "taskNumber": "17001001-002",
+            "taskName": "Add project to Expensify",
+            "taskDescription": "This is a new project, add this project on the Expensify app database, to enable project team to add expenses under this project.",
+            "taskAdminGuid": "95b5b836-161a-4961-bf89-d6e4220b457f",
+            "dueDate": "2018-01-11",
+            "deadline": "2018-01-18",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-274f-42df-82e5-93a90603faf0",
+            "taskNumber": "17001001-003",
+            "taskName": "Verify Billing Milestone - Initial Deposit",
+            "taskDescription": "If the Dependent Task has been completed, verify the Initial Deposit billing milestone as per the agreement and send the bill in accordance with the agreement.",
+            "taskAdminGuid": "95b5b838-4f11-4816-bd8b-81f9de4ab1f8",
+            "dueDate": "2018-01-11",
+            "deadline": "2018-01-18",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2908-4954-b711-78dc5a38549d",
+            "taskNumber": "17001001-004",
+            "taskName": "Sales Handover Meeting",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b83a-9016-46a9-9b1a-71f1e04639cc",
+            "dueDate": "2018-01-11",
+            "deadline": "2018-01-18",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2e39-4f9a-8da5-574f02e3c671",
+            "taskNumber": "17001001-005",
+            "taskName": "Confirm Project features",
+            "taskDescription": "Complete the Feature Confirmation for this project. Confirm all the items that are offered under base offering and additional hardware. This serves as the baseline for the project. \nNew items can and will be added as the project progresses.",
+            "taskAdminGuid": "95b5b83c-bc52-4297-aeec-996a0452b6bb",
+            "dueDate": "2018-01-17",
+            "deadline": "2018-01-31",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2ffc-4678-97ca-2b440f312cba",
+            "taskNumber": "17001001-006",
+            "taskName": "Engineering Kick-off meeting",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b83e-f471-42ae-8ca3-adf9fb77b2b4",
+            "dueDate": "2018-01-18",
+            "deadline": "2018-02-01",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-31a1-4915-85c0-24cd2ea32124",
+            "taskNumber": "17001001-007",
+            "taskName": "Share Tailored design guidelines",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b841-3934-43c4-b619-6e7e633aa1dd",
+            "dueDate": "2018-01-22",
+            "deadline": "2018-03-20",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-36dc-44b9-90f5-f2e1a1213ac4",
+            "taskNumber": "17001001-008",
+            "taskName": "Markup drawings",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b843-8123-4a19-b13f-e06ed62f8b13",
+            "dueDate": "2018-01-22",
+            "deadline": "2018-02-05",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-1d1f-41be-8f45-1790b002eae2",
+            "taskNumber": "17001001-009",
+            "taskName": "Review and confirm markup drawings",
+            "taskDescription": "Lead Engineer to ensure all mark-up and engineering packages are technically accurate and up to SmartONE engineering standards. Review the mark-up drawing set in its entirety, one pager, engineering package, mark-up notes and BOQ to ensure no gaps.",
+            "taskAdminGuid": "95b5b845-c143-4e23-9503-019990ad1f6d",
+            "dueDate": "2018-02-05",
+            "deadline": "2018-02-19",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-c3cb-4af3-8504-ac95fcbb8cc7",
+            "taskNumber": "17001001-068",
+            "taskName": "Create BOQ",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b847-e92b-4f6d-ae24-eff3167bd118",
+            "dueDate": "2018-02-12",
+            "deadline": "2018-02-27",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2aa4-41c8-8016-b35619b749d5",
+            "taskNumber": "17001001-010",
+            "taskName": "Design Network",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b84a-23b3-4a04-9914-97ddda0a0ca4",
+            "dueDate": "2018-02-19",
+            "deadline": "2018-03-06",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2c7b-4a0d-9326-4c16ce856b66",
+            "taskNumber": "17001001-011",
+            "taskName": "Input BOQ in Inventory Tracker",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b84c-5ec2-4d79-9f98-73a8be7ac361",
+            "dueDate": "2018-02-20",
+            "deadline": "2018-03-07",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-3390-4635-a21f-05e56ff5d506",
+            "taskNumber": "17001001-012",
+            "taskName": "Estimate Network Hardware Cost",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b84e-a043-438c-b378-2d00c9fd8ed0",
+            "dueDate": "2018-02-22",
+            "deadline": "2018-03-08",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-353a-469b-95e5-4e633a8c8d43",
+            "taskNumber": "17001001-013",
+            "taskName": "Share Network design with Stakeholders",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b850-de05-4719-92dc-4b37fd62d0a8",
+            "dueDate": "2018-02-27",
+            "deadline": "2018-03-13",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-1f92-4f12-b22f-cd581ec68bf7",
+            "taskNumber": "17001001-014",
+            "taskName": "List out Suite Numbers and towers",
+            "taskAdminGuid": "95b5b853-174c-4e42-a978-fd52fc483417",
+            "dueDate": "2018-03-01",
+            "deadline": "2018-03-15",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-2176-49ff-b819-bca510a3ee65",
+            "taskNumber": "17001001-015",
+            "taskName": "Create IP Schema",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b855-564d-4dd6-9a14-d04f92419030",
+            "dueDate": "2018-03-06",
+            "deadline": "2018-03-20",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-582c-4972-8239-972259548559",
+            "taskNumber": "17001001-032",
+            "taskName": "Sign construction contract/Implementation Agreement",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b87e-a9f2-49d3-8c34-5ab2ce228acd",
+            "dueDate": "2018-03-22",
+            "deadline": "2018-05-29",
+            "assignedUser": {
+                "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                "name": "Giulio De Gasperis"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-3893-44e2-a5c8-5645d9e6ceee",
+            "taskNumber": "17001001-016",
+            "taskName": "Site Safety Orientation",
+            "taskAdminGuid": "95b5b857-a4d4-4bd5-9968-f89ff3a392bc",
+            "dueDate": "2018-04-26",
+            "deadline": "2018-06-15",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-3a4b-44ab-a629-53ad08f83f75",
+            "taskNumber": "17001001-017",
+            "taskName": "Meet construction team",
+            "taskAdminGuid": "95b5b859-f321-473f-8717-c111a213d7bc",
+            "dueDate": "2018-04-30",
+            "deadline": "2018-06-15",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-3c03-4b4e-8ffe-83d4823be647",
+            "taskNumber": "17001001-018",
+            "taskName": "Confirm Model suite requirement",
+            "taskAdminGuid": "95b5b85c-495f-4318-9d9a-e143c0090ffe",
+            "dueDate": "2018-05-02",
+            "deadline": "2018-06-18",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-3e61-4db4-b512-a7d5d7392724",
+            "taskNumber": "17001001-019",
+            "taskName": "Review Delivery and Installation Schedule",
+            "taskAdminGuid": "95b5b85e-9373-4b1c-88c2-30e10f04e7ea",
+            "dueDate": "2018-05-02",
+            "deadline": "2018-06-18",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-401b-47ac-9700-25956f0336c6",
+            "taskNumber": "17001001-020",
+            "taskName": "HVAC Integration",
+            "taskDescription": "Confirm if HVAC system of Developers choice is integrated to SmartONE.",
+            "taskAdminGuid": "95b5b860-d018-420c-a9c7-9d1d97e8b5ab",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-41e9-4139-aa6a-5fd3293ecc79",
+            "taskNumber": "17001001-022",
+            "taskName": "Elevator Integration",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b863-0df7-4207-be21-f884f1522393",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-43ac-440f-8bf9-bf08273d4d7d",
+            "taskNumber": "17001001-023",
+            "taskName": "Blinds control integration",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b865-5fb4-4736-9a2f-5a16b6363a66",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-4590-448e-ab73-659bee3ff17c",
+            "taskNumber": "17001001-024",
+            "taskName": "Access Control",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b867-ac6d-4a51-99c5-b737bf29bb20",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-4733-49e8-982b-c10a46420983",
+            "taskNumber": "17001001-025",
+            "taskName": "Submetering",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b869-ea48-4c2c-a1f4-4d630fadc02e",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-490a-4a9b-9211-2be32040f595",
+            "taskNumber": "17001001-026",
+            "taskName": "EV charging",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b86c-26bf-4701-9c1f-209b68e7223c",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-4b19-43c4-876b-8b558ba6d1e0",
+            "taskNumber": "17001001-027",
+            "taskName": "Parking integration",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b86e-69d2-47b6-bb85-b74074efa90a",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-4d0a-4aca-8e5c-b21f3534f67e",
+            "taskNumber": "17001001-028",
+            "taskName": "Parcel integration?",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b870-bbda-4c17-87cf-1fb56aeb2dcb",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-4eac-4d2b-af9a-3265a3fc8173",
+            "taskNumber": "17001001-029",
+            "taskName": "Security Cameras Integration",
+            "taskDescription": "Integrate security cameras",
+            "taskAdminGuid": "95b5b873-0d19-452e-a1c3-a7a2970726b2",
+            "dueDate": "2018-05-04",
+            "deadline": "2018-06-19",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-5085-4367-bddc-1d9f8124c7cc",
+            "taskNumber": "17001001-021",
+            "taskName": "Order network Hardware",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b875-7530-4c33-9603-2541966240ae",
+            "dueDate": "2018-05-22",
+            "deadline": "2018-06-04",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-cfd6-428c-9c6d-2d36eb903b5b",
+            "taskNumber": "17001001-072",
+            "taskName": "Confirm Billing Milestone - 6 Months Prior to Occupancy",
+            "taskAdminGuid": "9674dd1a-5b4f-4eaa-9a02-09fdcbbf4445",
+            "dueDate": "2018-05-24",
+            "deadline": "2018-05-30",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-523e-42ec-93ab-e98cae5a25bc",
+            "taskNumber": "17001001-030",
+            "taskName": "Setup model suite",
+            "taskAdminGuid": "95b5b877-bd8c-4e41-b65c-add0f6782876",
+            "dueDate": "2018-05-25",
+            "deadline": "2018-06-19",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-53e3-4098-a181-8a1ed057a1d2",
+            "taskNumber": "17001001-034",
+            "taskName": "Introduce Marketing Team",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b883-74df-4529-8c5f-dc8f180e36be",
+            "dueDate": "2018-05-29",
+            "deadline": "2018-06-29",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-5593-4e2b-9c24-e1a2abc7b28a",
+            "taskNumber": "17001001-033",
+            "taskName": "Sign SOW Document",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b881-08e1-4bfa-ac12-b4459a381fd4",
+            "dueDate": "2018-05-29",
+            "deadline": "2018-06-29",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-59c4-4e1c-a01c-35624b442726",
+            "taskNumber": "17001001-031",
+            "taskName": "Verify Billing Milestone - 6 Months Prior to occupancy",
+            "taskAdminGuid": "95b5b87c-47cf-45bc-9840-66bf62b77874",
+            "dueDate": "2018-05-29",
+            "deadline": "2018-05-31",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-cd52-4bb7-bab7-767a46419e5a",
+            "taskNumber": "17001001-071",
+            "taskName": "Create in-suite wiring diagram",
+            "taskDescription": "Create Field Installation Guide",
+            "taskAdminGuid": "96b34450-0ff7-4c52-b9c6-4ae5dbb705e6",
+            "dueDate": "2018-05-29",
+            "deadline": "2018-06-21",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-5b59-43ce-ad04-a3aaa86253df",
+            "taskNumber": "17001001-035",
+            "taskName": "Confirm Delivery schedule",
+            "taskAdminGuid": "95b5b885-c5fd-4d91-8e2b-73780eeb3364",
+            "dueDate": "2018-06-04",
+            "deadline": "2018-06-29",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-5d3a-4a01-8b70-f3fb84260ad4",
+            "taskNumber": "17001001-036",
+            "taskName": "Confirm Door Lock and door specs",
+            "taskAdminGuid": "95b5b888-4012-48dd-9dfc-99a90c4bfe59",
+            "dueDate": "2018-06-04",
+            "deadline": "2018-06-29",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-5ed4-4a5a-97a6-8bf4300bf873",
+            "taskNumber": "17001001-037",
+            "taskName": "Meet with telco site team",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b88a-9ef0-43b2-8dec-b49721fc203f",
+            "dueDate": "2018-06-04",
+            "deadline": "2018-07-03",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-6315-41a7-8744-fb64a59553cf",
+            "taskNumber": "17001001-038",
+            "taskName": "Request Static IP with 1GBPS",
+            "taskDescription": "Request Static IP with 1GBPS",
+            "taskAdminGuid": "95b5b88c-e332-4b7b-a2fb-35fa5b45e17b",
+            "dueDate": "2018-06-04",
+            "deadline": "2018-07-03",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-64ba-4390-83cb-1c5ac6879049",
+            "taskNumber": "17001001-039",
+            "taskName": "Review Rough-ins and Power Receptacles",
+            "taskAdminGuid": "95b5b88f-3994-493d-bb81-f8a6437400c9",
+            "dueDate": "2018-06-04",
+            "deadline": "2018-07-03",
+            "assignedUser": {
+                "guid": "9493a24c-4316-4793-8528-2f11e59caf04",
+                "name": "Samin Yazdan"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-664f-4993-984a-b944e369eb03",
+            "taskNumber": "17001001-040",
+            "taskName": "Deliver light switches (if required)",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b891-a559-4bcb-b59d-b0ab924e89c8",
+            "dueDate": "2018-06-06",
+            "deadline": "2018-07-05",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-67fe-4fe6-8e31-9c67e65c66b7",
+            "taskNumber": "17001001-041",
+            "taskName": "Deliver Lobby Phone Back-boxes",
+            "taskAdminGuid": "95b5b893-eb2a-41d8-9b50-a96754a9949e",
+            "dueDate": "2018-06-06",
+            "deadline": "2018-07-05",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-d241-4205-b205-4af640b43e6e",
+            "taskNumber": "17001001-073",
+            "taskName": "Confirm Billing Milestone - Hardware Ordered",
+            "taskDescription": "Completing this task will confirm to Finance that they can send the bill for the upcoming billing milestone.",
+            "taskAdminGuid": "9674df76-422b-40b2-a74c-8c4e36003bf3",
+            "dueDate": "2018-06-12",
+            "deadline": "2018-07-13",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-69dc-429a-8b69-8d6b434d815c",
+            "taskNumber": "17001001-042",
+            "taskName": "Verify Billing Milestone - Hardware Received",
+            "taskAdminGuid": "95b5b896-41fc-4740-90bb-83d9f6aa1b6c",
+            "dueDate": "2018-06-13",
+            "deadline": "2018-07-17",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-6b7d-4696-bc9f-4ff561b202c3",
+            "taskNumber": "17001001-043",
+            "taskName": "Deliver Door Locks",
+            "taskAdminGuid": "95b5b898-ca38-4ae2-bf3e-ee4b62032171",
+            "dueDate": "2018-06-14",
+            "deadline": "2018-07-05",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-6d10-4e54-ae61-894cf87c64ea",
+            "taskNumber": "17001001-044",
+            "taskName": "Review Suite Wiring",
+            "taskDescription": "If the wiring is run from each device to another, PM to ensure the the correct wire is run to the right locations. PM can choose to send PC with the right documentation and guidance.",
+            "taskAdminGuid": "95b5b89b-2e42-4efc-82b4-0b6d40ee3fd1",
+            "dueDate": "2018-06-15",
+            "deadline": "2018-07-05",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-d46e-4c65-9907-ba46f544246f",
+            "taskNumber": "17001001-074",
+            "taskName": "App customization information",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "96c765af-b832-42c8-a6cf-550727629bc5",
+            "dueDate": "2018-06-18",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "96dd1c24-8b4b-47a6-a59e-da8182931663",
+                "name": "Dani Matti"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 1
+        },
+        {
+            "guid": "95b79d07-6f40-43b9-b89c-d5f3f56f8863",
+            "taskNumber": "17001001-045",
+            "taskName": "Review network Wiring and terminations",
+            "taskAdminGuid": "95b5b89d-86ad-46ef-9e33-3a19163e7183",
+            "dueDate": "2018-06-19",
+            "deadline": "2018-07-05",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7230-4588-9f33-69971b9b172f",
+            "taskNumber": "17001001-046",
+            "taskName": "Confirm MDF static IP address",
+            "taskAdminGuid": "95b5b89f-f58c-46e5-a7ef-138036b2665a",
+            "dueDate": "2018-06-19",
+            "deadline": "2018-07-09",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-73d9-4638-8151-193ae4029cae",
+            "taskNumber": "17001001-047",
+            "taskName": "Review LP roungh-ins",
+            "taskAdminGuid": "95b5b8a2-50cf-4fef-afdf-d6647a03c6ea",
+            "dueDate": "2018-06-21",
+            "deadline": "2018-07-11",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-75c3-42d8-bc4e-69b9cd30b5a8",
+            "taskNumber": "17001001-048",
+            "taskName": "Review Guard Phone rough-ins",
+            "taskAdminGuid": "95b5b8a4-c2d4-43da-9e1f-e24e2ce415e0",
+            "dueDate": "2018-06-21",
+            "deadline": "2018-07-11",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7778-45ea-a077-bce8e0eb00aa",
+            "taskNumber": "17001001-051",
+            "taskName": "Confirm Installation Schedule",
+            "taskDescription": "Share Installation checklist and Installation/PDI schedule",
+            "taskAdminGuid": "95b5b8a7-1f7e-4232-9ca3-11f2fa3b6132",
+            "dueDate": "2018-06-25",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7915-4e74-98e4-9814647856ed",
+            "taskNumber": "17001001-049",
+            "taskName": "Confirm Security Cameras to Integrate",
+            "taskDescription": "Confirm Community Cameras to Integrate",
+            "taskAdminGuid": "95b5b8a9-839b-4238-96c5-262ae5986d8a",
+            "dueDate": "2018-06-26",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7af8-4c41-a819-5c4d14b95085",
+            "taskNumber": "17001001-050",
+            "taskName": "Configure physical server",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8ab-e053-4cfd-8a99-e27efefb8a79",
+            "dueDate": "2018-06-26",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7d4a-4c27-8e85-2eb5e1923493",
+            "taskNumber": "17001001-052",
+            "taskName": "Basic Firewall Configuration",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8ae-38a6-4945-b062-fafef31978f3",
+            "dueDate": "2018-06-26",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-7f9e-4452-87cc-33d2863ccfc7",
+            "taskNumber": "17001001-053",
+            "taskName": "Network installation",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8b0-8944-48ab-9e85-aa5d02b2c2e7",
+            "dueDate": "2018-06-27",
+            "deadline": "2018-07-12",
+            "assignedUser": {
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-81c5-4353-879e-ac1836318cca",
+            "taskNumber": "17001001-064",
+            "taskName": "Setup Ruvie",
+            "taskAdminGuid": "95b5b8b2-ddb3-4595-9795-fadd3778fea9",
+            "dueDate": "2018-06-28",
+            "deadline": "2018-07-12",
+            "assignedUser": {
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-83e7-4b0b-ade3-6a7b604eb6e5",
+            "taskNumber": "17001001-055",
+            "taskName": "Install In-suite Hardware",
+            "taskAdminGuid": "95b5b8b7-749b-42ca-8d36-6c64e6006e27",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-09-03",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-8601-4ffb-a879-904faedf27ce",
+            "taskNumber": "17001001-059",
+            "taskName": "Install Community Hardware",
+            "taskAdminGuid": "95b5b8c1-36a2-4dab-b48e-72570024fcf2",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-07-23",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-880b-4705-bf48-4c3c7dabf1ea",
+            "taskNumber": "17001001-060",
+            "taskName": "Installation Progress Report",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8c3-7d7a-481c-8934-05e5582f9ba1",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-09-03",
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-91e5-4b31-b2e9-0d58395d8215",
+            "taskNumber": "17001001-054",
+            "taskName": "Send SLA",
+            "taskAdminGuid": "95b5b8b5-1cbe-4179-9fb4-ea6747ca7c71",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-07-11",
+            "assignedUser": {
+                "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                "name": "Giulio De Gasperis"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [
+                {
+                    "guid": "4c5be64e-c383-44f1-896e-8f3fcf2b6b7b",
+                    "taskNumber": "17001001-104",
+                    "taskName": "Test",
+                    "taskDescription": "",
+                    "dueDate": "2024-04-02",
+                    "deadline": "2024-04-30",
+                    "status": "NOT_STARTED",
+                    "rootTask": {
+                        "guid": "95b79d07-91e5-4b31-b2e9-0d58395d8215",
+                        "taskNumber": "17001001-054",
+                        "taskName": "Send SLA",
+                        "dueDate": "2018-06-29",
+                        "deadline": "2018-07-11",
+                        "status": "COMPLETED",
+                        "assignedUser": {
+                            "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                            "name": "Giulio De Gasperis"
+                        },
+                        "priority": "High",
+                        "progress": 100,
+                        "taskType": "PROJECT_TASK"
+                    },
+                    "assignedUser": {
+                        "guid": "9493a26d-c0c3-4300-8fea-bd1659b2034e",
+                        "name": "Alaa Atassi"
+                    },
+                    "priority": "Medium",
+                    "progress": 0,
+                    "taskType": "SUBTASK",
+                    "isActive": true,
+                    "createdAt": "2024-04-01T15:07:10.105476+00:00",
+                    "updatedAt": "2024-04-01T15:08:30.358073+00:00"
+                }
+            ],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 5
+        },
+        {
+            "guid": "96ed892a-d6a8-4822-92d1-d13746ba6472",
+            "taskNumber": "17001001-075",
+            "taskName": "Community Onboarding",
+            "taskDescription": "Use link to send on-boarding request to Software.\n\nhttps://smartone-solutions.atlassian.net/servicedesk/customer/portal/1/group/12/create/36",
+            "taskAdminGuid": "96c749c5-e3e9-458e-a66a-1c00e94ceac4",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-07-13",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-d8dd-4241-baa3-c4b74b1308fe",
+            "taskNumber": "17001001-076",
+            "taskName": "Customize Community App",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "96c76638-5ac1-4816-ab22-0e3066d77064",
+            "dueDate": "2018-06-29",
+            "deadline": "2018-07-13",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-8a12-4bd3-8c0c-bb4129d6c167",
+            "taskNumber": "17001001-056",
+            "taskName": "Assist Commission HVAC",
+            "taskAdminGuid": "95b5b8b9-dab2-4e85-91a8-4f5b9cff3cf2",
+            "dueDate": "2018-07-03",
+            "deadline": "2018-08-17",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "9662cd2a-6f71-4afe-9bc5-9850baa16ee5",
+            "taskNumber": "17001001-065",
+            "taskName": "Meet with Customer Care/Property Management Team",
+            "taskAdminGuid": "95f22899-e9d5-4571-b921-64519d12175f",
+            "dueDate": "2018-07-12",
+            "deadline": "2018-07-24",
+            "assignedUser": {
+                "guid": "94a43144-bb52-4626-aaf3-4700a55ac575",
+                "name": "Yacov Solomon"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-de0e-4de3-a3df-5a7f47330161",
+            "taskNumber": "17001001-077",
+            "taskName": "App UAT",
+            "taskDescription": "Test if the App works as intended",
+            "taskAdminGuid": "96c76cf7-fb12-44db-8f4f-97c9b5e42621",
+            "dueDate": "2018-07-13",
+            "deadline": "2018-07-27",
+            "assignedUser": {
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-8c89-4155-95b6-b843fa616a87",
+            "taskNumber": "17001001-057",
+            "taskName": "Test Hardware Integrations",
+            "taskDescription": "this task is deleted",
+            "taskAdminGuid": "95b5b8bc-a898-44e6-bb56-704ac7bbfd73",
+            "dueDate": "2018-07-17",
+            "deadline": "2018-08-08",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-8e51-4418-8620-98419bd1db8b",
+            "taskNumber": "17001001-058",
+            "taskName": "Test Integrations",
+            "taskDescription": "this task is deleted",
+            "taskAdminGuid": "95b5b8be-f157-4d75-be93-2c82efc4013a",
+            "dueDate": "2018-07-17",
+            "deadline": "2018-08-08",
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-901d-4c82-8b6e-de080065d0ea",
+            "taskNumber": "17001001-061",
+            "taskName": "Commissioning Checklist",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8c5-d27a-427b-887e-9673c96c0d9a",
+            "dueDate": "2018-07-17",
+            "deadline": "2018-08-22",
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "96ed892a-e270-4aac-9008-d9853b50fc8e",
+            "taskNumber": "17001001-078",
+            "taskName": "On-site Customer Care Training",
+            "taskDescription": "Meet with the customer care and property management team on-site and train on the SmartONE system deployed in their community, including Hardware, App.",
+            "taskAdminGuid": "96c76a83-04f2-4586-9541-5a04bb8c30f6",
+            "dueDate": "2018-07-23",
+            "deadline": "2018-07-31",
+            "assignedUser": {
+                "guid": "94a43144-bb52-4626-aaf3-4700a55ac575",
+                "name": "Yacov Solomon"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-93cb-4231-959f-de49f620f39d",
+            "taskNumber": "17001001-063",
+            "taskName": "Handover Documentation",
+            "taskDescription": "Auto generated task",
+            "taskAdminGuid": "95b5b8c8-29ae-4890-9502-51b29d84f1e7",
+            "dueDate": "2018-09-27",
+            "deadline": "2018-10-26",
+            "assignedUser": {
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "status": "NOT_REQUIRED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 0,
+            "commentCount": 0
+        },
+        {
+            "guid": "95b79d07-956c-4f01-978c-f9b318e375b9",
+            "taskNumber": "17001001-062",
+            "taskName": "Verify Billing Milestone - Project Handover",
+            "taskAdminGuid": "95b5b8ca-84e8-4c63-86e5-661cd5f15ac2",
+            "dueDate": "2018-10-04",
+            "deadline": "2018-11-02",
+            "assignedUser": {
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "status": "COMPLETED",
+            "taskType": "PROJECT_TASK",
+            "subTasks": [],
+            "priority": "High",
+            "progress": 100,
+            "commentCount": 0
+        },
+        {
+            "guid": "3de57d77-e904-4dca-a646-4997d2b0b415",
+            "taskNumber": "17001001-103",
+            "taskName": "Support Agreement Renewal",
+            "taskDescription": "Support Agreement Renewal is due on 03/12/2021 00:00:00",
+            "dueDate": "2021-03-12",
+            "deadline": "2021-07-29",
+            "assignedUser": {
+                "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                "name": "Giulio De Gasperis"
+            },
+            "status": "NOT_STARTED",
+            "taskType": "SLA_TASK",
+            "subTasks": [],
+            "priority": "Medium",
+            "progress": 30,
+            "commentCount": 2
+        }
+    ]
+}

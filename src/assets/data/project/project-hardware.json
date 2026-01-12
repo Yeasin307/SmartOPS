@@ -1,0 +1,258 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "405819af-77d4-47b0-bf61-bfbae5c4771d",
+            "hardware": {
+                "guid": "95b9be64-f41b-4629-ba79-2ef4651f0dfb",
+                "name": "Lobby Phone",
+                "code": "HDW-0008",
+                "modelNumbers": [
+                    "DRC-L7FM",
+                    "DRC-L7FMN"
+                ],
+                "firmwareVersions": [
+                    "Standard",
+                    "Custom"
+                ],
+                "colors": [
+                    "Standard"
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T00:39:17+00:00",
+                "updatedAt": "2022-09-13T23:26:38+00:00"
+            },
+            "modelNumber": "DRC-L7FM",
+            "firmwareVersion": "Standard",
+            "color": "Standard",
+            "customFirmware": false,
+            "totalCount": 6,
+            "offeringType": "BASE_OFFERING",
+            "actionBy": "NA",
+            "note": "Not sure of quantity of lobby phones",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:34:59.225037+00:00",
+            "updatedAt": "2024-05-29T18:34:59.225037+00:00"
+        },
+        {
+            "guid": "fbc70579-180b-41f5-bea9-2186ac0e0a20",
+            "hardware": {
+                "guid": "95b9b9f2-4197-46be-a1a3-9359d643076e",
+                "name": "Concierge Phone",
+                "code": "HDW-0003",
+                "modelNumbers": [
+                    "CDS-70M"
+                ],
+                "firmwareVersions": [
+                    "Standard",
+                    "Custom"
+                ],
+                "colors": [
+                    "Standard"
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T00:26:51+00:00",
+                "updatedAt": "2022-03-03T00:26:51+00:00"
+            },
+            "modelNumber": "CDS-70M",
+            "firmwareVersion": "Standard",
+            "color": "Standard",
+            "customFirmware": false,
+            "totalCount": 1,
+            "offeringType": "BASE_OFFERING",
+            "actionBy": "NA",
+            "note": "",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:30:59.310067+00:00",
+            "updatedAt": "2024-05-29T18:30:59.310067+00:00"
+        },
+        {
+            "guid": "cbfb7acd-470a-4131-945e-dac4205f2765",
+            "hardware": {
+                "guid": "95b9b8a6-781e-40f2-a63f-ee6c0bb2f356",
+                "name": "Digital Door Lock",
+                "code": "HDW-0002",
+                "modelNumbers": [
+                    "CDL-200P",
+                    "CDL-200L",
+                    "CDL-210P",
+                    "CDL-210L",
+                    "CDL-3BPR",
+                    "TBD"
+                ],
+                "firmwareVersions": [
+                    "MIFARE Classic",
+                    "EV2",
+                    "TBD"
+                ],
+                "colors": [
+                    "Black-Silver",
+                    "TBD",
+                    "Black-Black",
+                    "Blackbird Feather"
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T00:23:14+00:00",
+                "updatedAt": "2023-07-13T14:49:01+00:00"
+            },
+            "modelNumber": "CDL-3BPR",
+            "firmwareVersion": "MIFARE Classic",
+            "color": "Black-Silver",
+            "customFirmware": false,
+            "totalCount": 697,
+            "offeringType": "CUSTOM_REQUIREMENT",
+            "actionBy": "NA",
+            "note": "Since Wall Pad was upgraded to cloud 2.0. DDL is not connected to Wall Pads anymore.",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:30:29.079687+00:00",
+            "updatedAt": "2024-05-29T18:30:29.079687+00:00"
+        },
+        {
+            "guid": "fa2ecb1a-d84a-4428-9613-e8b6cd7cabb1",
+            "hardware": {
+                "guid": "95b9b7f8-fb14-4feb-8f46-d64ddcd9e3ce",
+                "name": "Wall Pad",
+                "code": "HDW-0001",
+                "modelNumbers": [
+                    "CIP-1000YW",
+                    "AT-CIP-1000YW",
+                    "AF-CIP-1000YW",
+                    "700MW"
+                ],
+                "firmwareVersions": [
+                    "Custom",
+                    "Standard"
+                ],
+                "colors": [
+                    "Standard"
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T00:21:20+00:00",
+                "updatedAt": "2022-09-12T19:23:06+00:00"
+            },
+            "modelNumber": "700MW",
+            "firmwareVersion": "Custom",
+            "color": "Standard",
+            "customFirmware": true,
+            "totalCount": 697,
+            "offeringType": "CUSTOM_REQUIREMENT",
+            "actionBy": "NA",
+            "note": "Upgraded Wall Pad to cloud 2.0",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:29:33.916069+00:00",
+            "updatedAt": "2024-05-29T18:29:33.91607+00:00"
+        }
+    ]
+}

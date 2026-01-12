@@ -1,0 +1,26 @@
+{
+    "success": true,
+    "data": {
+        "guid": "2904e49b-e919-4894-8120-9e28ab53caca",
+        "type": "M&E Contractor",
+        "description": "A company or organization that provides Mechanical and Electrical contracting services.",
+        "isADeveloper": false,
+        "isActive": true,
+        "createdByUser": {
+            "email": "harris@smart-one.ca",
+            "designation": "Director of Engineering",
+            "isActive": true,
+            "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+            "name": "Harris Siddiqui"
+        },
+        "updatedByUser": {
+            "email": "harris@smart-one.ca",
+            "designation": "Director of Engineering",
+            "isActive": true,
+            "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+            "name": "Harris Siddiqui"
+        },
+        "createdAt": "2024-10-22T13:18:50.164501+00:00",
+        "updatedAt": "2024-10-22T13:18:50.164502+00:00"
+    }
+}

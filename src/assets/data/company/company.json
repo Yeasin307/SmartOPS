@@ -1,0 +1,208 @@
+{
+    "success": true,
+    "data": {
+        "phone": "+1 416.591.0253",
+        "email": "info@5nine.ca",
+        "address": {
+            "city": "Toronto",
+            "state": "ON",
+            "zip": "M4M 2M9",
+            "country": "CA",
+            "fullAddress": " Toronto ON M4M 2M9 CA"
+        },
+        "isActive": true,
+        "companyType": {
+            "guid": "95b98c98-6088-4f9f-a916-af768d518932",
+            "type": "Construction Management",
+            "description": "Construction Contractor",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdAt": "2022-03-02T22:20:02+00:00",
+            "updatedAt": "2022-04-27T19:15:58+00:00"
+        },
+        "contacts": [
+            {
+                "guid": "02993b78-0fd4-4ded-919d-a0c91ede53dd",
+                "name": "Bashar Al-Najjar",
+                "title": "Senior Project Coordinator ",
+                "phone": "+16478778132",
+                "altPhone": "",
+                "email": "bashar.al-najjar@5nine.ca",
+                "notes": "",
+                "address": {
+                    "addressLine1": "",
+                    "city": "",
+                    "state": "ON",
+                    "zip": "",
+                    "country": "CA",
+                    "fullAddress": "  ON  CA"
+                },
+                "isActive": true,
+                "createdAt": "2024-04-08T17:42:31.512301+00:00",
+                "updatedAt": "2024-04-08T17:42:31.512301+00:00"
+            },
+            {
+                "guid": "430231fb-cc8e-4446-9b5d-574b480e6885",
+                "name": "Carlo Lombardo",
+                "title": "Site Superintendent",
+                "phone": "+16472704046",
+                "altPhone": "",
+                "email": "carlo.lombardo@5nine.ca",
+                "notes": "",
+                "address": {
+                    "addressLine1": "55 logan avenue",
+                    "city": "Toronto",
+                    "state": "ON",
+                    "zip": "m4m 2m9",
+                    "country": "CA",
+                    "fullAddress": "55 logan avenue Toronto ON m4m 2m9 CA"
+                },
+                "isActive": true,
+                "createdAt": "2024-07-18T17:40:01.775958+00:00",
+                "updatedAt": "2024-07-18T17:40:01.775958+00:00"
+            },
+            {
+                "guid": "987b87df-4e57-434f-8057-27e45f4ecf5b",
+                "name": "Kelly Cooper",
+                "title": "Construction Manager",
+                "phone": "+14165538914",
+                "email": "kelly.cooper@5nine.ca",
+                "address": {
+                    "country": "CA",
+                    "fullAddress": "    CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-02-16T16:01:19+00:00",
+                "updatedAt": "2024-07-08T13:50:29.8548+00:00"
+            },
+            {
+                "guid": "987b8843-5ecf-4dc7-8cc2-2b90c9fb93ac",
+                "name": "Phillip Marsland",
+                "title": "President",
+                "email": "phillip.marsland@5nine.ca",
+                "address": {
+                    "country": "CA",
+                    "fullAddress": "    CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-02-16T16:02:25+00:00",
+                "updatedAt": "2023-02-16T16:02:25+00:00"
+            },
+            {
+                "guid": "995ce955-9d26-45eb-bb9a-04ea6a3e0d64",
+                "name": "Jessica Weller",
+                "title": "Senior Project Manager",
+                "email": "jessica.weller@5nine.ca",
+                "address": {
+                    "state": "ON",
+                    "country": "CA",
+                    "fullAddress": "  ON  CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-06-08T16:55:07+00:00",
+                "updatedAt": "2023-06-08T16:55:07+00:00"
+            },
+            {
+                "guid": "97ecec79-ba84-4e8e-893b-cd2ab9008452",
+                "name": "Isabelle Malavoy-Mundle",
+                "title": "Project Coordinator | Design development",
+                "phone": "+1 647.567.1760",
+                "email": "isabelle.mundle@5nine.ca",
+                "address": {
+                    "city": "Toronto",
+                    "state": "ON",
+                    "zip": "M4M 2M9",
+                    "country": "CA",
+                    "fullAddress": " Toronto ON M4M 2M9 CA"
+                },
+                "isActive": true,
+                "createdByUser": {
+                    "email": "gavin@smart-one.ca",
+                    "designation": "Lead Engineer",
+                    "isActive": true,
+                    "guid": "9493a28c-d47e-4080-bfa5-8ccc5a5d9d1a",
+                    "name": "Gavin Ramsamy"
+                },
+                "createdAt": "2022-12-07T18:39:14+00:00",
+                "updatedAt": "2023-06-14T13:18:07+00:00"
+            },
+            {
+                "guid": "97eced09-6b50-4c48-9273-bb85171d5883",
+                "name": "Debbie S. Macdonald",
+                "title": "director | design development",
+                "phone": "+1 416.452.5582",
+                "email": "debbie.macdonald@5nine.ca",
+                "address": {
+                    "city": "Toronto",
+                    "state": "ON",
+                    "zip": "M4M 2M9",
+                    "country": "CA",
+                    "fullAddress": " Toronto ON M4M 2M9 CA"
+                },
+                "isActive": true,
+                "createdByUser": {
+                    "email": "gavin@smart-one.ca",
+                    "designation": "Lead Engineer",
+                    "isActive": true,
+                    "guid": "9493a28c-d47e-4080-bfa5-8ccc5a5d9d1a",
+                    "name": "Gavin Ramsamy"
+                },
+                "updatedByUser": {
+                    "email": "gavin@smart-one.ca",
+                    "designation": "Lead Engineer",
+                    "isActive": true,
+                    "guid": "9493a28c-d47e-4080-bfa5-8ccc5a5d9d1a",
+                    "name": "Gavin Ramsamy"
+                },
+                "createdAt": "2022-12-07T18:40:48+00:00",
+                "updatedAt": "2022-12-07T18:40:48+00:00"
+            },
+            {
+                "guid": "987b875a-3386-4d1f-8221-aade4956e214",
+                "name": "Claire Frye",
+                "title": "Project Coordinator",
+                "phone": "+1 416.553.0046",
+                "email": "claire.frye@5nine.ca",
+                "address": {
+                    "country": "CA",
+                    "fullAddress": "    CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-02-16T15:59:52+00:00",
+                "updatedAt": "2023-02-16T15:59:52+00:00"
+            },
+            {
+                "guid": "987b8b44-245f-4c9a-9998-050bf31b4c55",
+                "name": "Michael Pillon",
+                "title": "Site Superintendent",
+                "phone": "+1 647-654-8896",
+                "email": "michael.pillon@5nine.ca",
+                "address": {
+                    "country": "CA",
+                    "fullAddress": "    CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-02-16T16:10:48+00:00",
+                "updatedAt": "2023-02-16T16:12:23+00:00"
+            },
+            {
+                "guid": "9a3029a3-ccc2-4607-a782-23d1e39e4751",
+                "name": "Philip Fitzpatrick",
+                "title": "Site Super",
+                "phone": "+1 437.346.0427",
+                "email": "Philip.Fitzpatrick@5nine.ca",
+                "address": {
+                    "state": "ON",
+                    "country": "CA",
+                    "fullAddress": "  ON  CA"
+                },
+                "isActive": true,
+                "createdAt": "2023-09-21T17:14:37+00:00",
+                "updatedAt": "2023-09-21T17:14:37+00:00"
+            }
+        ],
+        "guid": "97ecebc9-4af4-4581-97dd-5ad9ee8578fd",
+        "name": "59 Project Management Inc",
+        "code": "O-111"
+    }
+}

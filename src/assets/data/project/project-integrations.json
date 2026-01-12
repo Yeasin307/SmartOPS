@@ -1,0 +1,379 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "7815a31e-4fd2-4374-966b-88783e888b3f",
+            "integrationItem": {
+                "guid": "95b9e35b-9f49-4271-9f62-7f18140a8d9a",
+                "code": "INT-0006",
+                "description": "Access Control",
+                "integrationType": "SOFTWARE",
+                "application": "Community",
+                "businessArrangement": "Integration Partner",
+                "vendors": [
+                    {
+                        "label": "CDVI Access Control Group",
+                        "value": "95b9d31d-2458-4f70-abe3-2870719b9dea"
+                    },
+                    {
+                        "label": "ICT",
+                        "value": "95b9cb1f-aaeb-4dbc-990d-6b858b51cc70"
+                    },
+                    {
+                        "label": "Dormakaba (KeyScan)",
+                        "value": "95b9d2c8-2eec-4984-abec-eac03eabe2e0"
+                    },
+                    {
+                        "label": "Brivo",
+                        "value": "95b9cb57-a8d1-44ac-b010-c02270893879"
+                    },
+                    {
+                        "label": "Hartmann Controls",
+                        "value": "9629feaf-f97e-41d5-bc3d-6a6b608a05be"
+                    },
+                    {
+                        "label": "Kantech",
+                        "value": "9701a726-bbe1-4b7f-abcc-98211da421d8"
+                    },
+                    {
+                        "label": "Mircom",
+                        "value": "96e366bd-d9ef-4a57-ae2d-0b2577fe9e66"
+                    },
+                    {
+                        "label": "Inner Range",
+                        "value": "a9a653db-cd89-4f82-b90b-96a8f9b8c816"
+                    }
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T02:22:39+00:00",
+                "updatedAt": "2025-07-11T13:46:00.305895+00:00"
+            },
+            "notes": "",
+            "type": "SOFTWARE",
+            "offeringType": "SOFTWARE_INTEGRATION",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [],
+                "guid": "95b9cb1f-aaeb-4dbc-990d-6b858b51cc70",
+                "name": "ICT",
+                "code": "O-020"
+            },
+            "businessArrangement": "Integration Partner",
+            "businessArrangementNotes": "",
+            "vendorVersion": "GX",
+            "vendorDirectSupport": false,
+            "totalCount": 1,
+            "actionBy": "NA",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:28:39.05509+00:00",
+            "updatedAt": "2024-05-29T18:28:39.05509+00:00"
+        },
+        {
+            "guid": "4b1398f1-cb25-441b-8e0e-7c42c72f492c",
+            "integrationItem": {
+                "guid": "95b9def3-3449-46d8-8978-dc2639405051",
+                "code": "INT-0002",
+                "description": "HVAC Integration",
+                "integrationType": "HARDWARE",
+                "application": "InSuite",
+                "businessArrangement": "Integration Partner",
+                "vendors": [
+                    {
+                        "label": "Bulldog Heat Pump",
+                        "value": "95b9c790-b4be-4d94-9bc3-8188abcc7f87"
+                    },
+                    {
+                        "label": "Omega Heat Pumps",
+                        "value": "95b9c7b3-cec6-466e-8730-f3e4625b7a45"
+                    },
+                    {
+                        "label": "Unilux HVAC",
+                        "value": "95b9c83f-e14b-4074-a8b2-cfacb84f4ab7"
+                    },
+                    {
+                        "label": "ClimateMaster Inc.",
+                        "value": "95b9c924-2a58-449a-b2fb-00f6e1fd45ca"
+                    },
+                    {
+                        "label": "Enerzone Inc.",
+                        "value": "95b9c96b-e94f-4fda-9d9b-c20f8edbb26b"
+                    },
+                    {
+                        "label": "Mitsubishi HVAC",
+                        "value": "95b9c9ef-b48d-4727-9bc6-1b3c7ca491d9"
+                    },
+                    {
+                        "label": "Salus",
+                        "value": "95d7a517-e5f5-4969-91f6-d4efa80dd849"
+                    },
+                    {
+                        "label": "NV Eco Vision",
+                        "value": "961a8d73-f926-4bd5-9bd1-8830e1cda0d7"
+                    },
+                    {
+                        "label": "LG Electronics Canada Inc.",
+                        "value": "c4023a8a-af9d-46ed-b92d-8662d5501cc5"
+                    },
+                    {
+                        "label": "Hitachi",
+                        "value": "d85ae691-a788-4581-afce-03121dab4339"
+                    },
+                    {
+                        "label": "Climetec Manufacturing Limited",
+                        "value": "b4f16d0d-debb-47d2-b18d-4018a0aa17a5"
+                    }
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T02:10:19+00:00",
+                "updatedAt": "2025-04-03T17:12:34.58512+00:00"
+            },
+            "notes": "",
+            "type": "HARDWARE",
+            "offeringType": "EXTERNAL_INTEGRATION",
+            "status": "ToBeConfirmed",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [],
+                "guid": "95b9c83f-e14b-4074-a8b2-cfacb84f4ab7",
+                "name": "Unilux HVAC",
+                "code": "O-015"
+            },
+            "businessArrangement": "Integration Partner",
+            "businessArrangementNotes": "",
+            "vendorVersion": "",
+            "vendorDirectSupport": false,
+            "totalCount": 1,
+            "actionBy": "NA",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2024-05-29T18:28:21.888284+00:00",
+            "updatedAt": "2024-12-19T17:03:21.058927+00:00"
+        },
+        {
+            "guid": "f15c4588-2f24-42ac-a7fe-4dc7a78abaab",
+            "integrationItem": {
+                "guid": "95ba19b1-68ee-45ba-a42f-d085af01da70",
+                "code": "INT-0008",
+                "description": "Smart Parcel Delivery System",
+                "integrationType": "SOFTWARE",
+                "application": "Community",
+                "businessArrangement": "N/A",
+                "vendors": [
+                    {
+                        "label": "Snaile Lockers",
+                        "value": "95b9d3ec-c5ca-43a7-bfc2-abe35d3f2b41"
+                    },
+                    {
+                        "label": "Parcel Pending",
+                        "value": "95b9d418-bddc-4d54-b8e7-82cc6599b0ad"
+                    },
+                    {
+                        "label": "LocKourier",
+                        "value": "95b9d444-5ec5-418c-892f-68e46e17bbb8"
+                    },
+                    {
+                        "label": "Bluemyth",
+                        "value": "95b9d458-b3b7-48fb-b086-4e28cc059215"
+                    },
+                    {
+                        "label": "Parcel One",
+                        "value": "2d924ed2-be71-49cd-ac5f-3becd60b115b"
+                    }
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T04:54:35+00:00",
+                "updatedAt": "2024-09-18T17:14:03.334832+00:00"
+            },
+            "notes": "",
+            "type": "SOFTWARE",
+            "offeringType": "SOFTWARE_INTEGRATION",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [],
+                "guid": "95b9d444-5ec5-418c-892f-68e46e17bbb8",
+                "name": "LocKourier",
+                "code": "O-031"
+            },
+            "businessArrangement": "N/A",
+            "businessArrangementNotes": "",
+            "vendorVersion": "",
+            "vendorDirectSupport": false,
+            "totalCount": 1,
+            "actionBy": "NA",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-29T18:27:19.910567+00:00",
+            "updatedAt": "2024-05-29T18:27:19.910567+00:00"
+        },
+        {
+            "guid": "c6eb6a68-b19a-4803-ad9d-7ba07f55e3d7",
+            "integrationItem": {
+                "guid": "95b9dfd6-8d16-4503-b98a-b4e151a29afd",
+                "code": "INT-0004",
+                "description": "Automated License Plate Reader",
+                "integrationType": "SOFTWARE",
+                "application": "Community",
+                "businessArrangement": "Integration Partner",
+                "vendors": [
+                    {
+                        "label": "LocoMobi",
+                        "value": "95b9c573-4ec9-4fdf-b551-c474e7634df2"
+                    },
+                    {
+                        "label": "Freely Parking",
+                        "value": "95b9d4bf-6b30-4e02-8180-f1fb459e4ebe"
+                    },
+                    {
+                        "label": "ParkCo",
+                        "value": "95b9d475-668b-42e6-a8f8-0a04f7d9226a"
+                    }
+                ],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-03-03T02:12:48+00:00",
+                "updatedAt": "2024-09-18T17:12:01.616872+00:00"
+            },
+            "notes": "",
+            "type": "SOFTWARE",
+            "offeringType": "SOFTWARE_INTEGRATION",
+            "company": {
+                "address": {
+                    "city": "Mississauga",
+                    "fullAddress": " Mississauga   "
+                },
+                "isActive": true,
+                "contacts": [],
+                "guid": "95b9c573-4ec9-4fdf-b551-c474e7634df2",
+                "name": "LocoMobi",
+                "code": "O-007"
+            },
+            "businessArrangement": "Integration Partner",
+            "businessArrangementNotes": "",
+            "vendorVersion": "",
+            "vendorDirectSupport": false,
+            "totalCount": 1,
+            "actionBy": "NA",
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-05-01T20:15:15.175879+00:00",
+            "updatedAt": "2024-05-01T20:15:15.175879+00:00"
+        }
+    ]
+}

@@ -1,0 +1,467 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "0b679042-7d3f-4000-a796-76664ed64ed4",
+            "name": "ProjectCommunityLink",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Permission to link projects to communities"
+        },
+        {
+            "guid": "581cc885-b3fc-4981-92f0-d05cdc588ea0",
+            "name": "UpdateSla",
+            "module": "ProjectManagement",
+            "menu": "Sla",
+            "description": "Update SLA"
+        },
+        {
+            "guid": "5385cde1-d99b-4372-bf12-ad4dc7568547",
+            "name": "ReadCompany",
+            "module": "Directory",
+            "menu": "Company",
+            "description": "Read Company"
+        },
+        {
+            "guid": "7fdb8cd4-29fb-4464-b0d8-9fd171031672",
+            "name": "CreateCompany",
+            "module": "Directory",
+            "menu": "Company",
+            "description": "Create Company"
+        },
+        {
+            "guid": "c3ca191d-589b-450c-81c8-1d745b7bd88d",
+            "name": "UpdateCompany",
+            "module": "Directory",
+            "menu": "Company",
+            "description": "Update Company"
+        },
+        {
+            "guid": "2cf8ae52-35af-4084-b55b-6fca888bb0d3",
+            "name": "ReadCompanyType",
+            "module": "Directory",
+            "menu": "CompanyType",
+            "description": "Read Company Type"
+        },
+        {
+            "guid": "5fb47a60-75dd-4f13-9162-cfd0f6efbe65",
+            "name": "CreateCompanyType",
+            "module": "Directory",
+            "menu": "CompanyType",
+            "description": "Create Company Type"
+        },
+        {
+            "guid": "9dddc770-2f55-4ff4-9bff-fb29bc3d9353",
+            "name": "UpdateCompanyType",
+            "module": "Directory",
+            "menu": "CompanyType",
+            "description": "Update Company Type"
+        },
+        {
+            "guid": "28894e72-4ef2-46d3-b614-03bdd495f284",
+            "name": "ReadTaskAdmin",
+            "module": "ProjectManagement",
+            "menu": "TaskAdmin",
+            "description": "Read Task Admin"
+        },
+        {
+            "guid": "103a97dc-d335-4866-8a29-8afca82d1caf",
+            "name": "CreateTaskAdmin",
+            "module": "ProjectManagement",
+            "menu": "TaskAdmin",
+            "description": "Create Task Admin"
+        },
+        {
+            "guid": "d7a8bc95-cbcf-4650-ae1f-72256635716c",
+            "name": "UpdateTaskAdmin",
+            "module": "ProjectManagement",
+            "menu": "TaskAdmin",
+            "description": "Update Task Admin"
+        },
+        {
+            "guid": "815d554f-30ac-4e49-b6e8-357742bf991c",
+            "name": "ReadHardware",
+            "module": "Features",
+            "menu": "Hardware",
+            "description": "Read Hardware"
+        },
+        {
+            "guid": "a83ecb6b-819d-437d-89ef-c6e7c51de151",
+            "name": "CreateHardware",
+            "module": "Features",
+            "menu": "Hardware",
+            "description": "Create Hardware"
+        },
+        {
+            "guid": "ec7b140f-a3c0-4285-9f6f-9a543d9151be",
+            "name": "UpdateHardware",
+            "module": "Features",
+            "menu": "Hardware",
+            "description": "Update Hardware"
+        },
+        {
+            "guid": "8d367bda-0df2-4035-94ee-b0d92760f704",
+            "name": "ReadIntegration",
+            "module": "Features",
+            "menu": "Integration",
+            "description": "Read Integration Items"
+        },
+        {
+            "guid": "2a0f6ef4-8bd9-41e2-8eb3-f4aa29126cc3",
+            "name": "CreateIntegration",
+            "module": "Features",
+            "menu": "Integration",
+            "description": "Create Integration Items"
+        },
+        {
+            "guid": "c2ac42ad-7ee3-4e6d-94b6-3695e44b26ab",
+            "name": "UpdateIntegration",
+            "module": "Features",
+            "menu": "Integration",
+            "description": "Update Integration Items"
+        },
+        {
+            "guid": "0eca6c1c-c4d2-4357-a3e8-244355dadfe3",
+            "name": "ReadAllProject",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Can View All Projects"
+        },
+        {
+            "guid": "3f2dde04-7c84-43dc-8670-8e8847865be9",
+            "name": "CreateProject",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Create New Projects"
+        },
+        {
+            "guid": "441b98d1-b7f7-4eab-97b6-250375564bb1",
+            "name": "UpdateProjectDetails",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Update Project Details Details"
+        },
+        {
+            "guid": "02186cb9-7707-4d43-b09c-cef5eb8eaebd",
+            "name": "UpdateProjectStatus",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Update Project Status"
+        },
+        {
+            "guid": "03b30513-fbe1-4e1f-9c6f-b3916c4361ef",
+            "name": "UpdateProjectMilestoneDates",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Update Project Milestone Dates"
+        },
+        {
+            "guid": "e70b0d27-2f6e-4900-87e1-2c9f0fb322b2",
+            "name": "ReadContact",
+            "module": "Directory",
+            "menu": "Contact",
+            "description": "Read Contact"
+        },
+        {
+            "guid": "8d9e99b4-d02c-40cd-8bbe-156a02cb7807",
+            "name": "CreateContact",
+            "module": "Directory",
+            "menu": "Contact",
+            "description": "Create Contact"
+        },
+        {
+            "guid": "f75aac6e-78b2-424f-a223-f1c7b4e63d66",
+            "name": "UpdateContact",
+            "module": "Directory",
+            "menu": "Contact",
+            "description": "Update Contact"
+        },
+        {
+            "guid": "ecdb75ae-c19a-4b81-9e1c-9d60d2045d72",
+            "name": "ReadProjectType",
+            "module": "ProjectManagement",
+            "menu": "ProjectType",
+            "description": "Read Project Type"
+        },
+        {
+            "guid": "3672203e-3064-47cf-84d7-e54f7f3878e9",
+            "name": "CreateProjectType",
+            "module": "ProjectManagement",
+            "menu": "ProjectType",
+            "description": "Create Project Type"
+        },
+        {
+            "guid": "8782ca44-3329-493d-99bd-236aac563182",
+            "name": "UpdateProjectType",
+            "module": "ProjectManagement",
+            "menu": "ProjectType",
+            "description": "Update Project Type"
+        },
+        {
+            "guid": "23e1838a-be6e-4b7f-92ef-91b474f47770",
+            "name": "ReadTask",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Read Task"
+        },
+        {
+            "guid": "3fe6426e-db5f-49c1-8303-848d7ab937d1",
+            "name": "CreateTask",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Create Task"
+        },
+        {
+            "guid": "36cc85f9-d428-4b71-bc71-627bb3c16436",
+            "name": "UpdateTask",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Update Task"
+        },
+        {
+            "guid": "e417f1e5-31d7-4a1e-b12f-b64845fa48ea",
+            "name": "ReadProjectHardware",
+            "module": "ProjectManagement",
+            "menu": "ProjectHardware",
+            "description": "Read Project Hardware"
+        },
+        {
+            "guid": "fdafdd51-ea31-4aef-a6b4-690ef5d47769",
+            "name": "CreateProjectHardware",
+            "module": "ProjectManagement",
+            "menu": "ProjectHardware",
+            "description": "Create Project Hardware"
+        },
+        {
+            "guid": "18d98c1e-b5e7-4fec-8bc5-0643d9573dc7",
+            "name": "UpdateProjectHardware",
+            "module": "ProjectManagement",
+            "menu": "ProjectHardware",
+            "description": "UpdateProject  Hardware"
+        },
+        {
+            "guid": "e24b551e-4a09-441e-b0b7-c4aceaa2fb47",
+            "name": "DeleteProjectHardware",
+            "module": "ProjectManagement",
+            "menu": "ProjectHardware",
+            "description": "Delete Project Hardware"
+        },
+        {
+            "guid": "9a73134d-4bb8-43ee-9f02-645782386bee",
+            "name": "ReadProjectIntegration",
+            "module": "ProjectManagement",
+            "menu": "ProjectIntegration",
+            "description": "Read Project Integration"
+        },
+        {
+            "guid": "6e8d4fa9-1f84-4728-8721-8927e29e9961",
+            "name": "CreateProjectIntegration",
+            "module": "ProjectManagement",
+            "menu": "ProjectIntegration",
+            "description": "Create Project Integration"
+        },
+        {
+            "guid": "d25b7a60-5757-450b-a1dd-b247f7556a84",
+            "name": "UpdateProjectIntegration",
+            "module": "ProjectManagement",
+            "menu": "ProjectIntegration",
+            "description": "Update Project Integration"
+        },
+        {
+            "guid": "c5545a99-37ae-40e5-91c6-2c6c52071a75",
+            "name": "DeleteProjectIntegration",
+            "module": "ProjectManagement",
+            "menu": "ProjectIntegration",
+            "description": "Delete Project Integration"
+        },
+        {
+            "guid": "573a544d-c393-4893-b65d-7137174864e4",
+            "name": "ReadProjectContact",
+            "module": "ProjectManagement",
+            "menu": "ProjectContact",
+            "description": "Read Project Contact"
+        },
+        {
+            "guid": "a3f60308-b815-415d-a2c8-5d8bfc7eef47",
+            "name": "CreateProjectContact",
+            "module": "ProjectManagement",
+            "menu": "ProjectContact",
+            "description": "Create Project Contact"
+        },
+        {
+            "guid": "849dad68-7364-4933-95be-2b229f27d01d",
+            "name": "UpdateProjectContact",
+            "module": "ProjectManagement",
+            "menu": "ProjectContact",
+            "description": "Update Project Contact"
+        },
+        {
+            "guid": "7efda485-71e4-48ca-bb81-215b820c8a6a",
+            "name": "DeleteProjectContact",
+            "module": "ProjectManagement",
+            "menu": "ProjectContact",
+            "description": "Delete Project Contact"
+        },
+        {
+            "guid": "e6fec2ec-ccbf-4474-afa3-d0c67b6c0d86",
+            "name": "ReadTaskWorkflow",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Read Task Workflow"
+        },
+        {
+            "guid": "7194ec61-30b2-4107-b040-be8e1d4a96c9",
+            "name": "CreateTaskWorkflow",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Create Task Workflow"
+        },
+        {
+            "guid": "41d36317-ad8e-451e-a1aa-422163dd4f4b",
+            "name": "ReadUser",
+            "module": "Foundation",
+            "menu": "User",
+            "description": "Read User"
+        },
+        {
+            "guid": "85aeb993-d888-4a67-97df-829e074726b8",
+            "name": "CreateUser",
+            "module": "Foundation",
+            "menu": "User",
+            "description": "Create User"
+        },
+        {
+            "guid": "55d2b4f8-9b1d-4e2c-bce6-19312a32e876",
+            "name": "UpdateUser",
+            "module": "Foundation",
+            "menu": "User",
+            "description": "Update User"
+        },
+        {
+            "guid": "9e9431a9-2db6-44b6-82ab-23f96570a240",
+            "name": "ReadRole",
+            "module": "Foundation",
+            "menu": "Role",
+            "description": "Read Role"
+        },
+        {
+            "guid": "635c3793-4476-4638-a580-cced00551cd7",
+            "name": "CreateRole",
+            "module": "Foundation",
+            "menu": "Role",
+            "description": "Create Role"
+        },
+        {
+            "guid": "e2d5cd5b-a8be-4e44-a6d6-c8e1864fb645",
+            "name": "UpdateRole",
+            "module": "Foundation",
+            "menu": "Role",
+            "description": "Update Role"
+        },
+        {
+            "guid": "1a1c3e37-6282-4fd8-9cbc-4bbea163b93a",
+            "name": "ReadExternalStakeholder",
+            "module": "ProjectManagement",
+            "menu": "ExternalStakeholder",
+            "description": "Read Stakeholder"
+        },
+        {
+            "guid": "22a653e8-e101-4739-ac45-a80cdadb5b74",
+            "name": "CreateExternalStakeholder",
+            "module": "ProjectManagement",
+            "menu": "ExternalStakeholder",
+            "description": "Create Stakeholder"
+        },
+        {
+            "guid": "0a51f9dc-40a9-4e21-afae-a55d27777d1a",
+            "name": "DeleteExternalStakeholder",
+            "module": "ProjectManagement",
+            "menu": "ExternalStakeholder",
+            "description": "Delete Stakeholder"
+        },
+        {
+            "guid": "ff565627-c812-47c2-bd6e-90112a233f3b",
+            "name": "ReadProjectTeam",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Read Team"
+        },
+        {
+            "guid": "795d97a6-2f65-4bbf-ba94-0199fb3375bf",
+            "name": "CreateProjectTeamMember",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Add Project tTeam Member"
+        },
+        {
+            "guid": "ad65d486-acf6-4485-a3a5-2ebfe3f40e81",
+            "name": "DeleteProjectTeamMember",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Add Project tTeam Member"
+        },
+        {
+            "guid": "583a4103-ca39-47fa-987b-fd748030e578",
+            "name": "AssignTaskOwner",
+            "module": "ProjectManagement",
+            "menu": "Task",
+            "description": "Assign Task Owner"
+        },
+        {
+            "guid": "af4a619a-172d-4c54-8029-fba11b3a4e3e",
+            "name": "ReadSlaAdmin",
+            "module": "ProjectManagement",
+            "menu": "SlaAdmin",
+            "description": "Read SLA Admin"
+        },
+        {
+            "guid": "70e62de7-fc46-45fc-abb5-4a3f3a93fff5",
+            "name": "CreateSlaAdmin",
+            "module": "ProjectManagement",
+            "menu": "SlaAdmin",
+            "description": "Create SLA Admin"
+        },
+        {
+            "guid": "0feed1f9-5205-45a3-a235-ed8f1004074f",
+            "name": "UpdateSlaAdmin",
+            "module": "ProjectManagement",
+            "menu": "SlaAdmin",
+            "description": "Update SLA Admin"
+        },
+        {
+            "guid": "ee9a2463-9d4c-475c-b954-0639378c3d66",
+            "name": "ReadSla",
+            "module": "ProjectManagement",
+            "menu": "Sla",
+            "description": "Read SLA"
+        },
+        {
+            "guid": "ec866e31-87cc-4ee4-9e6c-53187af6bf43",
+            "name": "CreateSla",
+            "module": "ProjectManagement",
+            "menu": "Sla",
+            "description": "Create SLA"
+        },
+        {
+            "guid": "bc7689e1-580f-48c1-83c2-9e2f9887b126",
+            "name": "ReadOwnProject",
+            "module": "ProjectManagement",
+            "menu": "Project",
+            "description": "Can only view the projects that the user is a team member of"
+        },
+        {
+            "guid": "ce62f009-393a-4b36-8f91-4cf01b44b10f",
+            "name": "DeleteSla",
+            "module": "ProjectManagement",
+            "menu": "Sla",
+            "description": "Delete SLA"
+        },
+        {
+            "guid": "751799dc-a104-4f99-a416-312cae07a997",
+            "name": "SortTaskAdmin",
+            "module": "ProjectManagement",
+            "menu": "TaskAdmin",
+            "description": "Sort Task Admin"
+        }
+    ]
+}

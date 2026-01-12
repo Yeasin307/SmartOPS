@@ -1,0 +1,4018 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+            "name": "Alessandro Pianosi",
+            "title": "Assistant Project Manager",
+            "phone": "+1 437 244 7825",
+            "altPhone": "+1 416 645 8861",
+            "email": "apianosi@tridel.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-03-16T13:32:14+00:00",
+            "updatedAt": "2023-03-16T13:32:14+00:00"
+        },
+        {
+            "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+            "name": "Sara Gomes",
+            "title": "Senior Project Coordinator",
+            "phone": "+1 437 238 1524",
+            "altPhone": "+1 416 386 4614",
+            "email": "saragomes@deltera.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-03-16T13:35:16+00:00",
+            "updatedAt": "2023-03-16T13:35:16+00:00"
+        },
+        {
+            "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+            "name": "Edley Chow",
+            "title": "Manager IT, Site Operations",
+            "phone": "+1 416-716-2252",
+            "altPhone": "+1 416.661.9290 x1639",
+            "email": "echow@tridel.com",
+            "address": {
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": "  ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-11-08T21:36:07+00:00",
+            "updatedAt": "2023-11-08T21:36:07+00:00"
+        },
+        {
+            "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+            "name": "Enzo Gallo",
+            "title": "Assistant Superintendent",
+            "phone": "+14163472485",
+            "altPhone": "",
+            "email": "vgallo@deltera.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "ON",
+                "zip": "",
+                "country": "CA",
+                "fullAddress": "  ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2024-04-05T13:35:01.097986+00:00",
+            "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+        },
+        {
+            "guid": "99afab6c-ff0b-41f2-89ce-9a16acf0226b",
+            "name": "Brian Storrie",
+            "title": "President",
+            "phone": "+1 416 846 3807",
+            "altPhone": "+1 416 883 2463",
+            "email": "brian@locomobiworld.com",
+            "address": {
+                "city": "Mississauga",
+                "state": "ON",
+                "zip": "L5L 0A1",
+                "country": "CA",
+                "fullAddress": " Mississauga ON L5L 0A1 CA"
+            },
+            "isActive": false,
+            "company": {
+                "address": {
+                    "city": "Mississauga",
+                    "fullAddress": " Mississauga   "
+                },
+                "isActive": true,
+                "contacts": [
+                    null
+                ],
+                "guid": "95b9c573-4ec9-4fdf-b551-c474e7634df2",
+                "name": "LocoMobi",
+                "code": "O-007"
+            },
+            "createdAt": "2023-07-19T20:15:43+00:00",
+            "updatedAt": "2025-02-07T14:34:40.263334+00:00"
+        },
+        {
+            "guid": "98bbde49-3804-4b61-b193-244f20985595",
+            "name": "Shivam Sharma",
+            "title": "Sales Manager",
+            "email": "shivam@locomobiworld.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": false,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    null
+                ],
+                "guid": "95b9d444-5ec5-418c-892f-68e46e17bbb8",
+                "name": "LocKourier",
+                "code": "O-031"
+            },
+            "createdAt": "2023-03-20T15:35:56+00:00",
+            "updatedAt": "2025-02-07T14:34:49.142083+00:00"
+        },
+        {
+            "guid": "98bbdd5f-3fa4-4d6a-9071-bca098009f8f",
+            "name": "Joseph Collins",
+            "title": "President",
+            "email": "joseph@lockourier.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98bbde49-3804-4b61-b193-244f20985595",
+                        "name": "Shivam Sharma",
+                        "title": "Sales Manager",
+                        "email": "shivam@locomobiworld.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": false,
+                        "createdAt": "2023-03-20T15:35:56+00:00",
+                        "updatedAt": "2025-02-07T14:34:49.142083+00:00"
+                    },
+                    null
+                ],
+                "guid": "95b9d444-5ec5-418c-892f-68e46e17bbb8",
+                "name": "LocKourier",
+                "code": "O-031"
+            },
+            "createdAt": "2023-03-20T15:33:23+00:00",
+            "updatedAt": "2023-05-26T16:43:52+00:00"
+        },
+        {
+            "guid": "0b3ba491-b047-4301-9aa6-c3e3160e11fa",
+            "name": "Adam Heisz",
+            "title": "General Manager",
+            "phone": "+16473003981",
+            "altPhone": "",
+            "email": "adamheisz@uniluxhvac.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    null
+                ],
+                "guid": "95b9c83f-e14b-4074-a8b2-cfacb84f4ab7",
+                "name": "Unilux HVAC",
+                "code": "O-015"
+            },
+            "createdAt": "2024-05-14T18:23:01.33159+00:00",
+            "updatedAt": "2024-05-14T18:24:24.436243+00:00"
+        },
+        {
+            "guid": "2fcd9d1e-2a1b-4a30-a759-e6931d593ca2",
+            "name": "Gary Vieira",
+            "title": "Account Manager",
+            "phone": "+16472943438",
+            "altPhone": "",
+            "email": "gary.vieira@rci.rogers.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    null
+                ],
+                "guid": "95487a46-b31b-4b7f-9e9f-7d486bbf550b",
+                "name": "Rogers",
+                "code": "O-002"
+            },
+            "createdAt": "2024-09-05T17:59:05.369093+00:00",
+            "updatedAt": "2024-09-05T18:00:13.436014+00:00"
+        },
+        {
+            "guid": "7c705e84-b364-4729-820b-985a697dd067",
+            "name": "Usamah Wadud",
+            "title": "IT Site Operations Manager",
+            "phone": "+16472156874",
+            "altPhone": "",
+            "email": "uwadud@deltera.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2024-04-18T21:05:08.067491+00:00",
+            "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+        },
+        {
+            "guid": "6207f396-e9ab-461f-a7a6-a14a55da1d61",
+            "name": "Ignatios Antoniadis",
+            "title": "Fibre & Construction Technician",
+            "phone": "+16473212187",
+            "altPhone": "",
+            "email": "Ignatios.antoniadis@rci.rogers.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "2800 Coventry Road",
+                "city": "Oakville",
+                "state": "ON",
+                "zip": "L6H 6R1",
+                "country": "CA",
+                "fullAddress": "2800 Coventry Road Oakville ON L6H 6R1 CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "2fcd9d1e-2a1b-4a30-a759-e6931d593ca2",
+                        "name": "Gary Vieira",
+                        "title": "Account Manager",
+                        "phone": "+16472943438",
+                        "altPhone": "",
+                        "email": "gary.vieira@rci.rogers.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-05T17:59:05.369093+00:00",
+                        "updatedAt": "2024-09-05T18:00:13.436014+00:00"
+                    },
+                    null
+                ],
+                "guid": "95487a46-b31b-4b7f-9e9f-7d486bbf550b",
+                "name": "Rogers",
+                "code": "O-002"
+            },
+            "createdAt": "2024-09-26T15:35:10.763587+00:00",
+            "updatedAt": "2024-09-27T17:20:42.814056+00:00"
+        },
+        {
+            "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+            "name": "Jim Hall",
+            "title": "Senior Site Super Intendant",
+            "email": "jhall@tridel.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-11-08T16:40:26+00:00",
+            "updatedAt": "2023-11-08T16:40:26+00:00"
+        },
+        {
+            "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+            "name": "Ralph Arcadi",
+            "title": "Site Superintendent, Construction",
+            "phone": "+14168419051",
+            "altPhone": "",
+            "email": "rarcadi@tridel.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2024-05-02T13:59:51.041567+00:00",
+            "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+        },
+        {
+            "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+            "name": "Barbara Fulton",
+            "title": "Project Coordinator",
+            "phone": "+1 647-383-7345",
+            "email": "bfulton@tridel.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-03T05:00:23+00:00",
+            "updatedAt": "2022-06-16T19:11:16+00:00"
+        },
+        {
+            "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+            "name": "Dexter Payaban",
+            "title": "IT Site Operations Manager",
+            "phone": "+14372488524",
+            "altPhone": "",
+            "email": "DPayaban@Deltera.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2024-09-30T19:56:05.770651+00:00",
+            "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+        },
+        {
+            "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+            "name": "Gabriela Vescio",
+            "title": "Finishing Superintendent",
+            "phone": "+1 416-560-2232",
+            "email": "gvescio@tridel.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-03T05:02:32+00:00",
+            "updatedAt": "2022-06-16T19:11:54+00:00"
+        },
+        {
+            "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+            "name": "Lucas Signorile",
+            "title": "",
+            "phone": "+1 416-420-1784",
+            "email": "LSignorile@deltera.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-03T05:03:27+00:00",
+            "updatedAt": "2022-03-03T05:03:27+00:00"
+        },
+        {
+            "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+            "name": "Suzanne Toole",
+            "title": "Property Manager",
+            "phone": "+1 437-222-3552",
+            "email": "aquabella.pm@delcondo.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-03T05:05:39+00:00",
+            "updatedAt": "2022-08-03T18:47:07+00:00"
+        },
+        {
+            "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+            "name": "Jonathan DeCarvalho",
+            "title": "Site Superintendent",
+            "phone": "+1 416-458-9567",
+            "email": "JDeCarvalho@Deltera.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-31T01:05:05+00:00",
+            "updatedAt": "2022-06-16T19:12:11+00:00"
+        },
+        {
+            "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+            "name": "Steve Ireland",
+            "title": "Project Manager",
+            "phone": "+1 647-226-7731",
+            "email": "sireland@deltera.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-03-03T05:01:16+00:00",
+            "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+        },
+        {
+            "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+            "name": "Angelina Guarini",
+            "title": "Assistant Site Superintendant",
+            "phone": "",
+            "altPhone": "",
+            "email": "AGuarini@Deltera.com",
+            "notes": "",
+            "address": {
+                "addressLine1": "",
+                "city": "",
+                "state": "",
+                "zip": "",
+                "country": "",
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2024-11-19T20:59:26.411166+00:00",
+            "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+        },
+        {
+            "guid": "96e150af-f189-4fbd-b522-5fa56fe7145c",
+            "name": "Rocco Simone",
+            "title": "Assistant Superintendent III",
+            "phone": "+1 416-268-9924",
+            "email": "rsimone@tridel.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    {
+                        "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+                        "name": "Angelina Guarini",
+                        "title": "Assistant Site Superintendant",
+                        "phone": "",
+                        "altPhone": "",
+                        "email": "AGuarini@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-11-19T20:59:26.411166+00:00",
+                        "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2022-07-27T21:57:35+00:00",
+            "updatedAt": "2022-07-27T21:57:35+00:00"
+        },
+        {
+            "guid": "971b76d7-d567-40e6-ac7c-d5adb819dddc",
+            "name": "Michael Wolf",
+            "title": "Project Manager",
+            "phone": "+1 647 281 7009",
+            "email": "michael.wolf@rci.rogers.com",
+            "address": {
+                "fullAddress": "    "
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "2fcd9d1e-2a1b-4a30-a759-e6931d593ca2",
+                        "name": "Gary Vieira",
+                        "title": "Account Manager",
+                        "phone": "+16472943438",
+                        "altPhone": "",
+                        "email": "gary.vieira@rci.rogers.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-05T17:59:05.369093+00:00",
+                        "updatedAt": "2024-09-05T18:00:13.436014+00:00"
+                    },
+                    {
+                        "guid": "6207f396-e9ab-461f-a7a6-a14a55da1d61",
+                        "name": "Ignatios Antoniadis",
+                        "title": "Fibre & Construction Technician",
+                        "phone": "+16473212187",
+                        "altPhone": "",
+                        "email": "Ignatios.antoniadis@rci.rogers.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "2800 Coventry Road",
+                            "city": "Oakville",
+                            "state": "ON",
+                            "zip": "L6H 6R1",
+                            "country": "CA",
+                            "fullAddress": "2800 Coventry Road Oakville ON L6H 6R1 CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-26T15:35:10.763587+00:00",
+                        "updatedAt": "2024-09-27T17:20:42.814056+00:00"
+                    },
+                    null
+                ],
+                "guid": "95487a46-b31b-4b7f-9e9f-7d486bbf550b",
+                "name": "Rogers",
+                "code": "O-002"
+            },
+            "createdAt": "2022-08-25T19:42:17+00:00",
+            "updatedAt": "2022-08-25T19:42:17+00:00"
+        },
+        {
+            "guid": "98b3a574-4833-4a6f-bdad-a2fc4e5f2947",
+            "name": "Chadi Loza",
+            "title": "Project Manager",
+            "phone": "+1 416 799 7333",
+            "email": "cloza@tridel.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    {
+                        "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+                        "name": "Angelina Guarini",
+                        "title": "Assistant Site Superintendant",
+                        "phone": "",
+                        "altPhone": "",
+                        "email": "AGuarini@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-11-19T20:59:26.411166+00:00",
+                        "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+                    },
+                    {
+                        "guid": "96e150af-f189-4fbd-b522-5fa56fe7145c",
+                        "name": "Rocco Simone",
+                        "title": "Assistant Superintendent III",
+                        "phone": "+1 416-268-9924",
+                        "email": "rsimone@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-07-27T21:57:35+00:00",
+                        "updatedAt": "2022-07-27T21:57:35+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-03-16T13:30:24+00:00",
+            "updatedAt": "2023-03-16T13:30:24+00:00"
+        },
+        {
+            "guid": "98b3a805-e24f-4ac7-9e69-c55c4c74e19f",
+            "name": "Tony Battista",
+            "title": "Vice President, Project Management",
+            "phone": "+1 416 736 2629",
+            "email": "TBattista@Tridel.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    {
+                        "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+                        "name": "Angelina Guarini",
+                        "title": "Assistant Site Superintendant",
+                        "phone": "",
+                        "altPhone": "",
+                        "email": "AGuarini@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-11-19T20:59:26.411166+00:00",
+                        "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+                    },
+                    {
+                        "guid": "96e150af-f189-4fbd-b522-5fa56fe7145c",
+                        "name": "Rocco Simone",
+                        "title": "Assistant Superintendent III",
+                        "phone": "+1 416-268-9924",
+                        "email": "rsimone@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-07-27T21:57:35+00:00",
+                        "updatedAt": "2022-07-27T21:57:35+00:00"
+                    },
+                    {
+                        "guid": "98b3a574-4833-4a6f-bdad-a2fc4e5f2947",
+                        "name": "Chadi Loza",
+                        "title": "Project Manager",
+                        "phone": "+1 416 799 7333",
+                        "email": "cloza@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:30:24+00:00",
+                        "updatedAt": "2023-03-16T13:30:24+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-03-16T13:37:35+00:00",
+            "updatedAt": "2023-03-16T13:37:35+00:00"
+        },
+        {
+            "guid": "99abb009-b370-4947-8a81-029c8427fa7b",
+            "name": "Mike Van Steendelaar",
+            "title": "Sales and Account Manager",
+            "phone": "+1 416-433-2481",
+            "email": "mike@locomobiworld.com",
+            "address": {
+                "city": "Mississauga",
+                "country": "CA",
+                "fullAddress": " Mississauga   CA"
+            },
+            "isActive": false,
+            "company": {
+                "address": {
+                    "city": "Mississauga",
+                    "fullAddress": " Mississauga   "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "99afab6c-ff0b-41f2-89ce-9a16acf0226b",
+                        "name": "Brian Storrie",
+                        "title": "President",
+                        "phone": "+1 416 846 3807",
+                        "altPhone": "+1 416 883 2463",
+                        "email": "brian@locomobiworld.com",
+                        "address": {
+                            "city": "Mississauga",
+                            "state": "ON",
+                            "zip": "L5L 0A1",
+                            "country": "CA",
+                            "fullAddress": " Mississauga ON L5L 0A1 CA"
+                        },
+                        "isActive": false,
+                        "createdAt": "2023-07-19T20:15:43+00:00",
+                        "updatedAt": "2025-02-07T14:34:40.263334+00:00"
+                    },
+                    null
+                ],
+                "guid": "95b9c573-4ec9-4fdf-b551-c474e7634df2",
+                "name": "LocoMobi",
+                "code": "O-007"
+            },
+            "createdAt": "2023-07-17T20:45:18+00:00",
+            "updatedAt": "2025-08-14T15:14:53.258728+00:00"
+        },
+        {
+            "guid": "9a90aaf3-4fd3-4f41-9d24-5018d6a865e1",
+            "name": "Carla Di Trani",
+            "title": "Site Superintendent",
+            "phone": "+1 416-805-3062",
+            "email": "cditrani@deltera.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    {
+                        "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+                        "name": "Angelina Guarini",
+                        "title": "Assistant Site Superintendant",
+                        "phone": "",
+                        "altPhone": "",
+                        "email": "AGuarini@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-11-19T20:59:26.411166+00:00",
+                        "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+                    },
+                    {
+                        "guid": "96e150af-f189-4fbd-b522-5fa56fe7145c",
+                        "name": "Rocco Simone",
+                        "title": "Assistant Superintendent III",
+                        "phone": "+1 416-268-9924",
+                        "email": "rsimone@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-07-27T21:57:35+00:00",
+                        "updatedAt": "2022-07-27T21:57:35+00:00"
+                    },
+                    {
+                        "guid": "98b3a574-4833-4a6f-bdad-a2fc4e5f2947",
+                        "name": "Chadi Loza",
+                        "title": "Project Manager",
+                        "phone": "+1 416 799 7333",
+                        "email": "cloza@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:30:24+00:00",
+                        "updatedAt": "2023-03-16T13:30:24+00:00"
+                    },
+                    {
+                        "guid": "98b3a805-e24f-4ac7-9e69-c55c4c74e19f",
+                        "name": "Tony Battista",
+                        "title": "Vice President, Project Management",
+                        "phone": "+1 416 736 2629",
+                        "email": "TBattista@Tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:37:35+00:00",
+                        "updatedAt": "2023-03-16T13:37:35+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-11-08T16:35:40+00:00",
+            "updatedAt": "2023-11-08T16:35:40+00:00"
+        },
+        {
+            "guid": "9a90abd3-622c-4e27-8e90-861bec3afdcf",
+            "name": "Manan Patel",
+            "title": "Assistant Project Manager",
+            "phone": "+1 437 331 5246",
+            "email": "mpatel@deltera.com",
+            "address": {
+                "city": "Toronto",
+                "state": "ON",
+                "country": "CA",
+                "fullAddress": " Toronto ON  CA"
+            },
+            "isActive": true,
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [
+                    {
+                        "guid": "98b3a61c-b096-46e4-9fe3-15fd4b0250fb",
+                        "name": "Alessandro Pianosi",
+                        "title": "Assistant Project Manager",
+                        "phone": "+1 437 244 7825",
+                        "altPhone": "+1 416 645 8861",
+                        "email": "apianosi@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:32:14+00:00",
+                        "updatedAt": "2023-03-16T13:32:14+00:00"
+                    },
+                    {
+                        "guid": "98b3a732-7696-40f0-a7b5-539ca61a45e3",
+                        "name": "Sara Gomes",
+                        "title": "Senior Project Coordinator",
+                        "phone": "+1 437 238 1524",
+                        "altPhone": "+1 416 386 4614",
+                        "email": "saragomes@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:35:16+00:00",
+                        "updatedAt": "2023-03-16T13:35:16+00:00"
+                    },
+                    {
+                        "guid": "9a911665-eda5-420b-aec3-a1a2c9d2a42a",
+                        "name": "Edley Chow",
+                        "title": "Manager IT, Site Operations",
+                        "phone": "+1 416-716-2252",
+                        "altPhone": "+1 416.661.9290 x1639",
+                        "email": "echow@tridel.com",
+                        "address": {
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T21:36:07+00:00",
+                        "updatedAt": "2023-11-08T21:36:07+00:00"
+                    },
+                    {
+                        "guid": "3fb6d092-2ff5-4a1c-bb31-730280df395d",
+                        "name": "Enzo Gallo",
+                        "title": "Assistant Superintendent",
+                        "phone": "+14163472485",
+                        "altPhone": "",
+                        "email": "vgallo@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "ON",
+                            "zip": "",
+                            "country": "CA",
+                            "fullAddress": "  ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-05T13:35:01.097986+00:00",
+                        "updatedAt": "2024-04-05T13:35:01.097986+00:00"
+                    },
+                    {
+                        "guid": "7c705e84-b364-4729-820b-985a697dd067",
+                        "name": "Usamah Wadud",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+16472156874",
+                        "altPhone": "",
+                        "email": "uwadud@deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "4800 Dufferin Street, Toronto, ON M3H 5S9",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "4800 Dufferin Street, Toronto, ON M3H 5S9    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-04-18T21:05:08.067491+00:00",
+                        "updatedAt": "2024-04-18T21:05:08.067491+00:00"
+                    },
+                    {
+                        "guid": "9a90aca7-e6f7-4def-909b-a02fc7652b1e",
+                        "name": "Jim Hall",
+                        "title": "Senior Site Super Intendant",
+                        "email": "jhall@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:40:26+00:00",
+                        "updatedAt": "2023-11-08T16:40:26+00:00"
+                    },
+                    {
+                        "guid": "24a08da7-2d0a-4e4d-b6c6-fd128f2073c2",
+                        "name": "Ralph Arcadi",
+                        "title": "Site Superintendent, Construction",
+                        "phone": "+14168419051",
+                        "altPhone": "",
+                        "email": "rarcadi@tridel.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-05-02T13:59:51.041567+00:00",
+                        "updatedAt": "2024-05-02T13:59:51.041567+00:00"
+                    },
+                    {
+                        "guid": "95ba1bc5-6dea-42a6-ad30-ad20194fefd6",
+                        "name": "Barbara Fulton",
+                        "title": "Project Coordinator",
+                        "phone": "+1 647-383-7345",
+                        "email": "bfulton@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:00:23+00:00",
+                        "updatedAt": "2022-06-16T19:11:16+00:00"
+                    },
+                    {
+                        "guid": "dcbd3963-6f00-47ff-8cd3-0ca443ba01cb",
+                        "name": "Dexter Payaban",
+                        "title": "IT Site Operations Manager",
+                        "phone": "+14372488524",
+                        "altPhone": "",
+                        "email": "DPayaban@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-09-30T19:56:05.770651+00:00",
+                        "updatedAt": "2024-09-30T19:56:05.770651+00:00"
+                    },
+                    {
+                        "guid": "95ba1c89-2324-4351-b3ed-4afc9d9049f8",
+                        "name": "Gabriela Vescio",
+                        "title": "Finishing Superintendent",
+                        "phone": "+1 416-560-2232",
+                        "email": "gvescio@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:02:32+00:00",
+                        "updatedAt": "2022-06-16T19:11:54+00:00"
+                    },
+                    {
+                        "guid": "95ba1cde-693e-40c4-b3cf-98c989d51258",
+                        "name": "Lucas Signorile",
+                        "title": "",
+                        "phone": "+1 416-420-1784",
+                        "email": "LSignorile@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:03:27+00:00",
+                        "updatedAt": "2022-03-03T05:03:27+00:00"
+                    },
+                    {
+                        "guid": "95ba1da7-9723-4d0e-ac1b-5a643b105669",
+                        "name": "Suzanne Toole",
+                        "title": "Property Manager",
+                        "phone": "+1 437-222-3552",
+                        "email": "aquabella.pm@delcondo.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:05:39+00:00",
+                        "updatedAt": "2022-08-03T18:47:07+00:00"
+                    },
+                    {
+                        "guid": "95f230a1-4d66-4df4-9823-a7e4995f11f0",
+                        "name": "Jonathan DeCarvalho",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-458-9567",
+                        "email": "JDeCarvalho@Deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-31T01:05:05+00:00",
+                        "updatedAt": "2022-06-16T19:12:11+00:00"
+                    },
+                    {
+                        "guid": "95ba1c16-731a-4d5c-a215-25ccc7caf96d",
+                        "name": "Steve Ireland",
+                        "title": "Project Manager",
+                        "phone": "+1 647-226-7731",
+                        "email": "sireland@deltera.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-03-03T05:01:16+00:00",
+                        "updatedAt": "2024-05-02T15:34:57.086727+00:00"
+                    },
+                    {
+                        "guid": "7418ffcb-69e6-484f-bc61-22cacd08e98d",
+                        "name": "Angelina Guarini",
+                        "title": "Assistant Site Superintendant",
+                        "phone": "",
+                        "altPhone": "",
+                        "email": "AGuarini@Deltera.com",
+                        "notes": "",
+                        "address": {
+                            "addressLine1": "",
+                            "city": "",
+                            "state": "",
+                            "zip": "",
+                            "country": "",
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2024-11-19T20:59:26.411166+00:00",
+                        "updatedAt": "2024-11-19T20:59:26.411166+00:00"
+                    },
+                    {
+                        "guid": "96e150af-f189-4fbd-b522-5fa56fe7145c",
+                        "name": "Rocco Simone",
+                        "title": "Assistant Superintendent III",
+                        "phone": "+1 416-268-9924",
+                        "email": "rsimone@tridel.com",
+                        "address": {
+                            "fullAddress": "    "
+                        },
+                        "isActive": true,
+                        "createdAt": "2022-07-27T21:57:35+00:00",
+                        "updatedAt": "2022-07-27T21:57:35+00:00"
+                    },
+                    {
+                        "guid": "98b3a574-4833-4a6f-bdad-a2fc4e5f2947",
+                        "name": "Chadi Loza",
+                        "title": "Project Manager",
+                        "phone": "+1 416 799 7333",
+                        "email": "cloza@tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:30:24+00:00",
+                        "updatedAt": "2023-03-16T13:30:24+00:00"
+                    },
+                    {
+                        "guid": "98b3a805-e24f-4ac7-9e69-c55c4c74e19f",
+                        "name": "Tony Battista",
+                        "title": "Vice President, Project Management",
+                        "phone": "+1 416 736 2629",
+                        "email": "TBattista@Tridel.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-03-16T13:37:35+00:00",
+                        "updatedAt": "2023-03-16T13:37:35+00:00"
+                    },
+                    {
+                        "guid": "9a90aaf3-4fd3-4f41-9d24-5018d6a865e1",
+                        "name": "Carla Di Trani",
+                        "title": "Site Superintendent",
+                        "phone": "+1 416-805-3062",
+                        "email": "cditrani@deltera.com",
+                        "address": {
+                            "city": "Toronto",
+                            "state": "ON",
+                            "country": "CA",
+                            "fullAddress": " Toronto ON  CA"
+                        },
+                        "isActive": true,
+                        "createdAt": "2023-11-08T16:35:40+00:00",
+                        "updatedAt": "2023-11-08T16:35:40+00:00"
+                    },
+                    null
+                ],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "createdAt": "2023-11-08T16:38:07+00:00",
+            "updatedAt": "2023-11-08T16:38:07+00:00"
+        }
+    ]
+}

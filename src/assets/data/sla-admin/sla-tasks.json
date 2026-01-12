@@ -1,0 +1,26 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "05dc4c8e-2ee1-4911-94b4-67bdea4c3fbd",
+            "taskName": "Support Agreement Renewal",
+            "taskDescription": "Contact property owner to negotiate and sign Support agreement renewal",
+            "dueDateDays": 100,
+            "dueDateApproaches": "BEFORE_EXPIRY",
+            "deadlineDays": 1,
+            "deadlineApproaches": "BEFORE_EXPIRY",
+            "taskOwnerRole": {
+                "guid": "949e2e3b-2093-4528-af8a-7304e67d7440",
+                "name": "Chief Operations Officer",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdAt": "2021-10-12T18:36:53+00:00",
+                "updatedAt": "2024-09-19T15:50:28.846955+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-02-27T20:43:46.592929+00:00",
+            "updatedAt": "2024-02-27T20:43:46.592929+00:00"
+        }
+    ]
+}

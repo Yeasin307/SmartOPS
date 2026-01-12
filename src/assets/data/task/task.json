@@ -1,0 +1,36 @@
+{
+    "success": true,
+    "data": {
+        "taskAdminDescription": "Confirm Billing Milestone - 6 Months Prior to Occupancy",
+        "project": {
+            "guid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "projectNumber": "17001001",
+            "communityName": "Ten York",
+            "stage": "In_Service"
+        },
+        "subTasks": [],
+        "commentCount": 0,
+        "manuallyAssigned": false,
+        "priority": "Low",
+        "progress": 100,
+        "taskType": "PROJECT_TASK",
+        "notifiedOwnerAt": null,
+        "isActive": true,
+        "updatedByUser": {
+            "guid": "0f5c88b4-d92d-4bd7-8262-79936feb82dc",
+            "name": "Omar Ferdous"
+        },
+        "updatedAt": "2024-09-05T18:56:07.648687+00:00",
+        "guid": "96ed892a-c785-462d-918a-f29e89d837d9",
+        "taskNumber": "17001001-069",
+        "taskName": "Confirm Billing Milestone - Construction Start",
+        "dueDate": "2016-01-16",
+        "deadline": "2016-01-22",
+        "taskAdminGuid": "9674da89-95da-4f32-bf4e-8a19746db6d9",
+        "assignedUser": {
+            "guid": "96b7171a-fa42-4e96-be8f-174864f3cb87",
+            "name": "Kiyan Jamal"
+        },
+        "status": "COMPLETED"
+    }
+}

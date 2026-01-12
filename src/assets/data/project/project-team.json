@@ -1,0 +1,504 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "3d656948-e669-4774-a0fb-25b4ccd684fd",
+            "role": {
+                "guid": "99f40e9c-aa71-47e3-b6a4-3de59fa2ba52",
+                "name": "Account Executive",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2023-08-22T20:09:22+00:00",
+                "updatedAt": "2024-06-24T13:29:27.79753+00:00"
+            },
+            "user": {
+                "email": "jessica.naumoff@smart-one.ca",
+                "designation": "Sales Manager -  Eastern Canada",
+                "isActive": true,
+                "guid": "cbc465bc-14ea-42a2-b268-3a7328dc6e52",
+                "name": "Jessica Naumoff"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "Omar.Ferdous@smart-one.ca",
+                "designation": "Project Manager",
+                "isActive": true,
+                "guid": "0f5c88b4-d92d-4bd7-8262-79936feb82dc",
+                "name": "Omar Ferdous"
+            },
+            "updatedByUser": {
+                "email": "Omar.Ferdous@smart-one.ca",
+                "designation": "Project Manager",
+                "isActive": true,
+                "guid": "0f5c88b4-d92d-4bd7-8262-79936feb82dc",
+                "name": "Omar Ferdous"
+            },
+            "createdAt": "2024-10-29T16:52:16.444397+00:00",
+            "updatedAt": "2024-10-29T16:52:16.444397+00:00"
+        },
+        {
+            "guid": "96ed89e7-cd3c-49a5-8f03-b9236481e557",
+            "role": {
+                "guid": "949e2e3b-2093-4528-af8a-7304e67d7440",
+                "name": "Chief Operations Officer",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-10-12T18:36:53+00:00",
+                "updatedAt": "2024-09-19T15:50:28.846955+00:00"
+            },
+            "user": {
+                "email": "giulio@smart-one.ca",
+                "designation": "COO",
+                "isActive": true,
+                "guid": "94939bdd-e828-42b2-83fa-cff3a484c760",
+                "name": "Giulio De Gasperis"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2022-08-02T23:47:30+00:00",
+            "updatedAt": "2022-08-02T23:47:30+00:00"
+        },
+        {
+            "guid": "96ed89e7-3f4e-42c6-ba7e-fc253a7d3fdf",
+            "role": {
+                "guid": "949e47ca-aacd-4c54-9ecf-0dfbefb447a6",
+                "name": "Customer Support",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "alaa@smart-one.ca",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "guid": "9493a26d-c0c3-4300-8fea-bd1659b2034e",
+                    "name": "Alaa Atassi"
+                },
+                "createdAt": "2021-10-12T19:48:22+00:00",
+                "updatedAt": "2024-03-07T16:03:14.38051+00:00"
+            },
+            "user": {
+                "email": "angela.checchia@smart-one.ca",
+                "designation": "Customer Support Manager",
+                "isActive": true,
+                "guid": "99ffd306-d292-426c-98f4-552716a161d2",
+                "name": "Angela Checchia"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2022-08-02T23:47:30+00:00",
+            "updatedAt": "2022-08-02T23:47:30+00:00"
+        },
+        {
+            "guid": "96ed89e7-5c64-4e77-9ff6-33431ebf094d",
+            "role": {
+                "guid": "95b57727-c5bd-4066-880a-aa020c6e066a",
+                "name": "Finance",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-02-28T21:36:47+00:00",
+                "updatedAt": "2024-02-27T15:53:14.697833+00:00"
+            },
+            "user": {
+                "email": "Ahmed@smart-one.ca",
+                "designation": "AR Clerk",
+                "isActive": true,
+                "guid": "95b7b369-5d7a-481c-8504-53593747e682",
+                "name": "Ahmed Albazz"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2022-08-02T23:47:30+00:00",
+            "updatedAt": "2022-08-02T23:47:30+00:00"
+        },
+        {
+            "guid": "96ed89e7-7da2-4c28-b8d0-5cab5e6c6396",
+            "role": {
+                "guid": "95b5778a-9e27-44c1-84d6-683d9db4c1c3",
+                "name": "IoT Engineer",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-02-28T21:37:51+00:00",
+                "updatedAt": "2024-02-27T15:52:26.899242+00:00"
+            },
+            "user": {
+                "email": "haseeb@smart-one.ca",
+                "designation": "IoT Engineer",
+                "isActive": true,
+                "guid": "95bd8def-9b42-41e8-9e5e-64de69e1179a",
+                "name": "Haseeb Khawaja"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2022-08-02T23:47:30+00:00",
+            "updatedAt": "2022-08-02T23:47:30+00:00"
+        },
+        {
+            "guid": "b9ff586f-741e-4ee9-bc19-fef516ad7a80",
+            "role": {
+                "guid": "93edef60-dc81-40e3-a1fb-34f6e863ce44",
+                "name": "Lead Engineer",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-07-17T11:37:22+00:00",
+                "updatedAt": "2024-09-19T15:49:57.481198+00:00"
+            },
+            "user": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-04-17T12:55:05.965727+00:00",
+            "updatedAt": "2024-04-17T12:55:05.965727+00:00"
+        },
+        {
+            "guid": "9a226b20-99a0-4789-ab7c-779b053830a0",
+            "role": {
+                "guid": "98de8465-0b55-4f56-bbaf-ed5eb9e5ea98",
+                "name": "Project Manager",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2023-04-06T20:58:33+00:00",
+                "updatedAt": "2024-04-23T19:57:31.67426+00:00"
+            },
+            "user": {
+                "email": "samin@smart-one.ca",
+                "designation": "Project Manager",
+                "isActive": true,
+                "guid": "9493a24c-4316-4793-8528-2f11e59caf04",
+                "name": "Samin Yazdan"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "bollman@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "guid": "9493a1f1-19e7-49e2-b82d-e7c3dc25f4f4",
+                "name": "Bollman Blanco"
+            },
+            "updatedByUser": {
+                "email": "bollman@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "guid": "9493a1f1-19e7-49e2-b82d-e7c3dc25f4f4",
+                "name": "Bollman Blanco"
+            },
+            "createdAt": "2023-09-14T21:16:08+00:00",
+            "updatedAt": "2023-09-14T21:16:08+00:00"
+        },
+        {
+            "guid": "96ed89e8-29b9-411e-b877-b160a016f3f5",
+            "role": {
+                "guid": "95b576a6-10ab-4cc4-a4a2-1b2a4de48bd7",
+                "name": "Software PM",
+                "description": "",
+                "rolePermissions": [],
+                "isActive": true,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2022-02-28T21:35:22+00:00",
+                "updatedAt": "2024-02-27T15:48:49.796499+00:00"
+            },
+            "user": {
+                "email": "jagdeep@smart-one.ca",
+                "designation": "Program Manager",
+                "isActive": true,
+                "guid": "95b7b317-4048-49c7-8554-9327b510b92d",
+                "name": "Jagdeep Singh"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2022-08-02T23:47:31+00:00",
+            "updatedAt": "2022-08-02T23:47:31+00:00"
+        },
+        {
+            "guid": "970bc038-f306-4163-9534-93939083ffe4",
+            "user": {
+                "email": "nazanin@smart-one.ca",
+                "isActive": false,
+                "guid": "95b7b4c3-4911-445a-8642-a076293c4e44",
+                "name": "Nazanin Younesy"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-08-18T00:14:13+00:00",
+            "updatedAt": "2022-08-18T00:14:13+00:00"
+        },
+        {
+            "guid": "8ffb2eb1-7a2e-4941-9a9f-d057ed1980f0",
+            "user": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-04-17T12:54:52.562333+00:00",
+            "updatedAt": "2024-04-17T12:54:52.562333+00:00"
+        },
+        {
+            "guid": "96c0c2a7-59d7-4be7-bc4a-05a1c7b6d446",
+            "user": {
+                "email": "alaa@smart-one.ca",
+                "designation": "Admin",
+                "isActive": false,
+                "guid": "9493a26d-c0c3-4300-8fea-bd1659b2034e",
+                "name": "Alaa Atassi"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "alaa@smart-one.ca",
+                "designation": "Admin",
+                "isActive": false,
+                "guid": "9493a26d-c0c3-4300-8fea-bd1659b2034e",
+                "name": "Alaa Atassi"
+            },
+            "updatedByUser": {
+                "email": "alaa@smart-one.ca",
+                "designation": "Admin",
+                "isActive": false,
+                "guid": "9493a26d-c0c3-4300-8fea-bd1659b2034e",
+                "name": "Alaa Atassi"
+            },
+            "createdAt": "2024-04-01T15:08:30.361593+00:00",
+            "updatedAt": "2024-04-01T15:08:30.361593+00:00"
+        },
+        {
+            "guid": "970bc406-992e-4fbd-82ff-f5e41126fbb1",
+            "user": {
+                "email": "kiyan.jamal@smart-one.ca",
+                "isActive": false,
+                "guid": "96b7171a-fa42-4e96-be8f-174864f3cb87",
+                "name": "Kiyan Jamal"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-08-18T00:24:52+00:00",
+            "updatedAt": "2022-08-18T00:24:52+00:00"
+        },
+        {
+            "guid": "99911e6d-b300-4602-9a26-b95ff05f674d",
+            "user": {
+                "email": "dani@smart-one.ca",
+                "isActive": false,
+                "guid": "96dd1c24-8b4b-47a6-a59e-da8182931663",
+                "name": "Dani Matti"
+            },
+            "isActive": true,
+            "createdByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "updatedByUser": {
+                "email": "viparvez@gmail.com",
+                "isActive": true,
+                "guid": "934d36e8-709a-469d-8033-6491258d6cc0",
+                "name": "SYSTEM"
+            },
+            "createdAt": "2023-07-04T15:46:38+00:00",
+            "updatedAt": "2023-07-04T15:46:38+00:00"
+        }
+    ]
+}

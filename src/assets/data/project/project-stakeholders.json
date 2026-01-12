@@ -1,0 +1,172 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "5879feff-58f7-4111-84bd-94bbef7969b3",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "contacts": [],
+                "guid": "954879d3-56e9-4a38-9e57-b078165b044f",
+                "name": "Tridel",
+                "code": "C-001"
+            },
+            "companyType": {
+                "guid": "95b98c98-6088-4f9f-a916-af768d518932",
+                "type": "Construction Management",
+                "description": "Construction Contractor",
+                "isADeveloper": false,
+                "isActive": true,
+                "createdAt": "2022-03-02T22:20:02+00:00",
+                "updatedAt": "2022-04-27T19:15:58+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-08-07T18:23:38.414465+00:00",
+            "updatedAt": "2024-08-07T18:23:38.414465+00:00"
+        },
+        {
+            "guid": "50b3cdc1-9049-4d70-b55c-c69db8af0764",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "company": {
+                "address": {
+                    "city": "Mississauga",
+                    "fullAddress": " Mississauga   "
+                },
+                "isActive": true,
+                "companyType": {
+                    "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                    "type": "Manufacturer",
+                    "description": "All vendors fall under this type",
+                    "isADeveloper": false,
+                    "isActive": true,
+                    "createdAt": "2022-01-14T00:52:52+00:00",
+                    "updatedAt": "2022-03-04T00:55:46+00:00"
+                },
+                "contacts": [],
+                "guid": "95b9c573-4ec9-4fdf-b551-c474e7634df2",
+                "name": "LocoMobi",
+                "code": "O-007"
+            },
+            "companyType": {
+                "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                "type": "Manufacturer",
+                "description": "All vendors fall under this type",
+                "isADeveloper": false,
+                "isActive": true,
+                "createdAt": "2022-01-14T00:52:52+00:00",
+                "updatedAt": "2022-03-04T00:55:46+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-05-01T20:15:15.209515+00:00",
+            "updatedAt": "2024-05-01T20:15:15.209515+00:00"
+        },
+        {
+            "guid": "b9b1a6e5-2419-48fe-a207-236204bcc2a7",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "companyType": {
+                    "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                    "type": "Manufacturer",
+                    "description": "All vendors fall under this type",
+                    "isADeveloper": false,
+                    "isActive": true,
+                    "createdAt": "2022-01-14T00:52:52+00:00",
+                    "updatedAt": "2022-03-04T00:55:46+00:00"
+                },
+                "contacts": [],
+                "guid": "95b9c83f-e14b-4074-a8b2-cfacb84f4ab7",
+                "name": "Unilux HVAC",
+                "code": "O-015"
+            },
+            "companyType": {
+                "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                "type": "Manufacturer",
+                "description": "All vendors fall under this type",
+                "isADeveloper": false,
+                "isActive": true,
+                "createdAt": "2022-01-14T00:52:52+00:00",
+                "updatedAt": "2022-03-04T00:55:46+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-05-29T18:28:21.906234+00:00",
+            "updatedAt": "2024-05-29T18:28:21.906234+00:00"
+        },
+        {
+            "guid": "48808890-4f2a-471e-bbb7-a9694e2a0a65",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "companyType": {
+                    "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                    "type": "Manufacturer",
+                    "description": "All vendors fall under this type",
+                    "isADeveloper": false,
+                    "isActive": true,
+                    "createdAt": "2022-01-14T00:52:52+00:00",
+                    "updatedAt": "2022-03-04T00:55:46+00:00"
+                },
+                "contacts": [],
+                "guid": "95b9cb1f-aaeb-4dbc-990d-6b858b51cc70",
+                "name": "ICT",
+                "code": "O-020"
+            },
+            "companyType": {
+                "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                "type": "Manufacturer",
+                "description": "All vendors fall under this type",
+                "isADeveloper": false,
+                "isActive": true,
+                "createdAt": "2022-01-14T00:52:52+00:00",
+                "updatedAt": "2022-03-04T00:55:46+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-05-29T18:28:39.069886+00:00",
+            "updatedAt": "2024-05-29T18:28:39.069886+00:00"
+        },
+        {
+            "guid": "ed125591-adb1-4a23-9703-5cc4da7c1e97",
+            "projectGuid": "95b79d07-0df2-41a1-924a-98b6748fe36f",
+            "company": {
+                "address": {
+                    "fullAddress": "    "
+                },
+                "isActive": true,
+                "companyType": {
+                    "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                    "type": "Manufacturer",
+                    "description": "All vendors fall under this type",
+                    "isADeveloper": false,
+                    "isActive": true,
+                    "createdAt": "2022-01-14T00:52:52+00:00",
+                    "updatedAt": "2022-03-04T00:55:46+00:00"
+                },
+                "contacts": [],
+                "guid": "95b9d444-5ec5-418c-892f-68e46e17bbb8",
+                "name": "LocKourier",
+                "code": "O-031"
+            },
+            "companyType": {
+                "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+                "type": "Manufacturer",
+                "description": "All vendors fall under this type",
+                "isADeveloper": false,
+                "isActive": true,
+                "createdAt": "2022-01-14T00:52:52+00:00",
+                "updatedAt": "2022-03-04T00:55:46+00:00"
+            },
+            "isActive": true,
+            "createdAt": "2024-05-29T18:27:20.206577+00:00",
+            "updatedAt": "2024-05-29T18:27:20.206577+00:00"
+        }
+    ]
+}

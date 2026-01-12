@@ -1,0 +1,1013 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "2904e49b-e919-4894-8120-9e28ab53caca",
+            "type": "M&E Contractor",
+            "description": "A company or organization that provides Mechanical and Electrical contracting services.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-10-22T13:18:50.164501+00:00",
+            "updatedAt": "2024-10-22T13:18:50.164502+00:00"
+        },
+        {
+            "guid": "389c2ecb-b6c6-4296-940b-965a571d05e6",
+            "type": "Mechanical Consultant",
+            "description": "A company or organization that functions as an Mechanical Consultant on a project.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-10-22T13:14:16.564358+00:00",
+            "updatedAt": "2024-10-22T13:14:16.564358+00:00"
+        },
+        {
+            "guid": "bdd4ef92-6c83-4947-a428-7e6459a1f064",
+            "type": "Electrical Consultant",
+            "description": "A company or organization that functions as an Electrical Consultant on a project.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-10-22T13:13:55.430103+00:00",
+            "updatedAt": "2024-10-22T13:13:55.430104+00:00"
+        },
+        {
+            "guid": "9c16981f-d81c-4ac0-9a1a-664e95eecf94",
+            "type": "Door Manufacturer",
+            "description": "A stakeholder in the project that manufactures and preps the suite entry doors.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-10-09T15:04:51.183194+00:00",
+            "updatedAt": "2024-10-09T15:04:51.183195+00:00"
+        },
+        {
+            "guid": "bd61fd75-2b04-472c-a602-2da409c4a87d",
+            "type": "Low Voltage Contractor",
+            "description": "A stakeholder on a project that pulls low voltage cables for SmartONE and/or the community",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-10-09T15:03:53.314676+00:00",
+            "updatedAt": "2024-10-09T15:03:53.314676+00:00"
+        },
+        {
+            "guid": "9d2aafca-a09f-48fb-8172-f0928c23c322",
+            "type": "Installer",
+            "description": "A company that is hired by SmartONE to install and commission the SmartONE system.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2024-09-03T18:53:34.514477+00:00",
+            "updatedAt": "2024-09-03T18:53:34.514477+00:00"
+        },
+        {
+            "guid": "d9c5185d-438d-4bb5-8534-48f9c81ab4aa",
+            "type": "Property Management",
+            "description": "A company manages the upkeep of a property.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "jai@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-10-07T12:46:00+00:00",
+                "updatedAt": "2021-10-12T00:01:00+00:00",
+                "guid": "9493a223-d9a4-4ef0-bf3e-32916dcbb7a1",
+                "name": "Jai Khilrani"
+            },
+            "updatedByUser": {
+                "email": "jai@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-10-07T12:46:00+00:00",
+                "updatedAt": "2021-10-12T00:01:00+00:00",
+                "guid": "9493a223-d9a4-4ef0-bf3e-32916dcbb7a1",
+                "name": "Jai Khilrani"
+            },
+            "createdAt": "2024-03-08T15:52:01.397241+00:00",
+            "updatedAt": "2024-03-08T15:52:01.397241+00:00"
+        },
+        {
+            "guid": "9980fe38-020c-484f-a553-2afee4da2c42",
+            "type": "Service Provider",
+            "description": "A company that is providing a service to a community",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2023-06-26T15:23:19+00:00",
+            "updatedAt": "2023-06-26T15:23:19+00:00"
+        },
+        {
+            "guid": "9978dedf-f2da-4e9b-aaca-e2a0a91ef454",
+            "type": "Base building network contractor",
+            "description": "Companies responsible for building the converged network infrastructure; not limited to but can include: providing network hardware: switches, firewall, servers and network virtualization, network configuration, assigning VLANs etc.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "gavin@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-10-07T12:48:00+00:00",
+                "updatedAt": "2023-02-13T16:41:19+00:00",
+                "guid": "9493a28c-d47e-4080-bfa5-8ccc5a5d9d1a",
+                "name": "Gavin Ramsamy"
+            },
+            "updatedByUser": {
+                "email": "gavin@smart-one.ca",
+                "designation": "Lead Engineer",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdByUser": {
+                        "email": "s.monir.parvez@gmail.com",
+                        "designation": "Admin",
+                        "isActive": false,
+                        "createdAt": "2021-04-30T11:42:50+00:00",
+                        "updatedAt": "2022-11-01T15:53:00+00:00",
+                        "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                        "name": "Sirajum Monir Parvez"
+                    },
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-10-07T12:48:00+00:00",
+                "updatedAt": "2023-02-13T16:41:19+00:00",
+                "guid": "9493a28c-d47e-4080-bfa5-8ccc5a5d9d1a",
+                "name": "Gavin Ramsamy"
+            },
+            "createdAt": "2023-06-22T14:29:03+00:00",
+            "updatedAt": "2023-06-22T14:29:33+00:00"
+        },
+        {
+            "guid": "970745e7-2760-4998-8ab9-68eced705848",
+            "type": "Supplier",
+            "description": "Supplier of equipment(s) or services manufactured by another organization.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-08-15T18:48:53+00:00",
+            "updatedAt": "2022-08-15T18:48:53+00:00"
+        },
+        {
+            "guid": "96c72d16-c913-44a0-847a-3425ad648b7a",
+            "type": "Architectural",
+            "description": "Architectural",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-07-14T22:06:31+00:00",
+            "updatedAt": "2022-07-14T22:06:31+00:00"
+        },
+        {
+            "guid": "95b98c98-6088-4f9f-a916-af768d518932",
+            "type": "Construction Management",
+            "description": "Construction Contractor",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-03-02T22:20:02+00:00",
+            "updatedAt": "2022-04-27T19:15:58+00:00"
+        },
+        {
+            "guid": "962a0740-83c5-49e6-81d1-286c37e81475",
+            "type": "Mechanical Contractor",
+            "description": "Company that contracts mechanical jobs",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-04-27T19:15:44+00:00",
+            "updatedAt": "2022-04-27T19:15:44+00:00"
+        },
+        {
+            "guid": "95b8003b-8bcf-4ace-a6a6-d5825273a59c",
+            "type": "M&E Consultants",
+            "description": "Electrical or Mechanical Consultants",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-03-02T03:51:44+00:00",
+            "updatedAt": "2022-03-15T22:25:41+00:00"
+        },
+        {
+            "guid": "95d3ca78-d5d4-4b21-aa39-4568a5f5f3ad",
+            "type": "Electrical Contractor",
+            "description": "Organization that offers Electrical Installation Services on a project.",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-03-15T22:24:35+00:00",
+            "updatedAt": "2022-03-15T22:24:35+00:00"
+        },
+        {
+            "guid": "95d3ca30-1931-4a7b-9a29-d3e2dac456c3",
+            "type": "Security Contractor",
+            "description": "Company that provides Security System services",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "createdByUser": {
+                    "email": "s.monir.parvez@gmail.com",
+                    "designation": "Admin",
+                    "isActive": false,
+                    "createdAt": "2021-04-30T11:42:50+00:00",
+                    "updatedAt": "2022-11-01T15:53:00+00:00",
+                    "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                    "name": "Sirajum Monir Parvez"
+                },
+                "createdAt": "2021-06-18T11:50:33+00:00",
+                "updatedAt": "2022-10-13T14:40:59+00:00",
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            },
+            "createdAt": "2022-03-15T22:23:47+00:00",
+            "updatedAt": "2022-03-15T22:23:47+00:00"
+        },
+        {
+            "guid": "95593403-df45-4a69-ba6b-a168d1edc019",
+            "type": "Manufacturer",
+            "description": "All vendors fall under this type",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "updatedByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "createdAt": "2022-01-14T00:52:52+00:00",
+            "updatedAt": "2022-03-04T00:55:46+00:00"
+        },
+        {
+            "guid": "940eb463-d434-4e9a-b1ad-f91708adb98c",
+            "type": "Individual",
+            "description": "An individual",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "updatedByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "createdAt": "2021-08-02T16:52:48+00:00",
+            "updatedAt": "2022-01-26T21:10:24+00:00"
+        },
+        {
+            "guid": "938e24f8-04c8-418c-91db-4b34fe79bb70",
+            "type": "Telco",
+            "description": "Telecommunication Service Providers",
+            "isADeveloper": false,
+            "isActive": true,
+            "createdByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "updatedByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "createdAt": "2021-05-30T13:05:48+00:00",
+            "updatedAt": "2022-01-14T00:52:22+00:00"
+        },
+        {
+            "guid": "938e212d-79cc-40cf-a84e-23bc27b562c1",
+            "type": "Developer",
+            "description": "Developers are builders",
+            "isADeveloper": true,
+            "isActive": true,
+            "createdByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "updatedByUser": {
+                "email": "s.monir.parvez@gmail.com",
+                "designation": "Admin",
+                "isActive": false,
+                "updatedByUser": {
+                    "email": "harris@smart-one.ca",
+                    "designation": "Director of Engineering",
+                    "isActive": true,
+                    "createdAt": "2021-06-18T11:50:33+00:00",
+                    "updatedAt": "2022-10-13T14:40:59+00:00",
+                    "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                    "name": "Harris Siddiqui"
+                },
+                "createdAt": "2021-04-30T11:42:50+00:00",
+                "updatedAt": "2022-11-01T15:53:00+00:00",
+                "guid": "93522e84-7ab5-41c8-84f2-9e9ab2b142db",
+                "name": "Sirajum Monir Parvez"
+            },
+            "createdAt": "2021-05-30T12:55:12+00:00",
+            "updatedAt": "2022-01-14T00:52:19+00:00"
+        }
+    ]
+}

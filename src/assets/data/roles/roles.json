@@ -1,0 +1,245 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "9a68b36c-c634-4721-8077-691506a6d366",
+            "name": "Systems Analyst",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2023-10-19T19:46:15+00:00",
+            "updatedAt": "2024-02-27T15:45:55.400568+00:00"
+        },
+        {
+            "guid": "96c7770d-1d07-4793-bfa5-5fded4bfbb5a",
+            "name": "Software Tech People",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2022-07-15T01:33:20+00:00",
+            "updatedAt": "2024-02-20T14:08:09.512627+00:00"
+        },
+        {
+            "guid": "95b576a6-10ab-4cc4-a4a2-1b2a4de48bd7",
+            "name": "Software PM",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-02-28T21:35:22+00:00",
+            "updatedAt": "2024-02-27T15:48:49.796499+00:00"
+        },
+        {
+            "guid": "95b5787a-7e5a-4256-9447-5c67aa46c293",
+            "name": "Site Tech",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-02-28T21:40:29+00:00",
+            "updatedAt": "2024-06-27T20:04:51.410326+00:00"
+        },
+        {
+            "guid": "97e8a913-efc6-42e8-9b60-f8aef21c1811",
+            "name": "Sales Coordinator",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-12-05T15:47:28+00:00",
+            "updatedAt": "2024-02-27T15:51:52.309219+00:00"
+        },
+        {
+            "guid": "98de8465-0b55-4f56-bbaf-ed5eb9e5ea98",
+            "name": "Project Manager",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2023-04-06T20:58:33+00:00",
+            "updatedAt": "2024-04-23T19:57:31.67426+00:00"
+        },
+        {
+            "guid": "949e2ee0-2012-4a53-8076-18b6140b033b",
+            "name": "Project Coordinator",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2021-10-12T18:38:41+00:00",
+            "updatedAt": "2024-06-10T21:12:22.086518+00:00"
+        },
+        {
+            "guid": "95b57805-8cb9-47da-a914-8ecbaf87e825",
+            "name": "Network Analyst",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2022-02-28T21:39:12+00:00",
+            "updatedAt": "2024-02-20T14:01:21.109475+00:00"
+        },
+        {
+            "guid": "9914a6d2-b5a0-4321-aa43-c420e4d40e7e",
+            "name": "Marketing Coordinator",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2023-05-03T18:49:32+00:00",
+            "updatedAt": "2024-02-27T19:02:12.200002+00:00"
+        },
+        {
+            "guid": "93edef60-dc81-40e3-a1fb-34f6e863ce44",
+            "name": "Lead Engineer",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2021-07-17T11:37:22+00:00",
+            "updatedAt": "2024-09-19T15:49:57.481198+00:00"
+        },
+        {
+            "guid": "95b5778a-9e27-44c1-84d6-683d9db4c1c3",
+            "name": "IoT Engineer",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-02-28T21:37:51+00:00",
+            "updatedAt": "2024-02-27T15:52:26.899242+00:00"
+        },
+        {
+            "guid": "95b57727-c5bd-4066-880a-aa020c6e066a",
+            "name": "Finance",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-02-28T21:36:47+00:00",
+            "updatedAt": "2024-02-27T15:53:14.697833+00:00"
+        },
+        {
+            "guid": "96c76531-5ebc-4b5d-8ef0-c58991edf232",
+            "name": "Director of Marketing",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-07-15T00:43:23+00:00",
+            "updatedAt": "2024-11-05T20:19:56.710428+00:00"
+        },
+        {
+            "guid": "9a80e414-3e93-4665-8f9f-efd51c7da1ce",
+            "name": "Director of Implementation",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2023-10-31T20:22:10+00:00",
+            "updatedAt": "2024-09-19T15:50:11.166654+00:00"
+        },
+        {
+            "guid": "ff7fa4ee-0a42-4d54-8901-ccfd4b0a7ee8",
+            "name": "Director of Engineering",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2024-05-03T19:41:43.137429+00:00",
+            "updatedAt": "2024-09-19T15:47:55.457206+00:00"
+        },
+        {
+            "guid": "984d8263-3341-406f-95bb-7afab0f9f930",
+            "name": "Design",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2023-01-24T18:57:54+00:00",
+            "updatedAt": "2024-02-21T13:32:53.691709+00:00"
+        },
+        {
+            "guid": "949e47ca-aacd-4c54-9ecf-0dfbefb447a6",
+            "name": "Customer Support",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2021-10-12T19:48:22+00:00",
+            "updatedAt": "2024-03-07T16:03:14.38051+00:00"
+        },
+        {
+            "guid": "949e2e3b-2093-4528-af8a-7304e67d7440",
+            "name": "Chief Operations Officer",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2021-10-12T18:36:53+00:00",
+            "updatedAt": "2024-09-19T15:50:28.846955+00:00"
+        },
+        {
+            "guid": "97eecec3-40a3-4171-bdda-1f87f144432c",
+            "name": "CEO",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2022-12-08T17:07:49+00:00",
+            "updatedAt": "2024-02-27T15:47:55.979092+00:00"
+        },
+        {
+            "guid": "97461cea-4482-4068-a684-503451f51e00",
+            "name": "Business Analyst",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2022-09-16T00:31:26+00:00",
+            "updatedAt": "2024-02-21T13:35:14.880649+00:00"
+        },
+        {
+            "guid": "949b8a77-e14b-487c-ba37-a1b48d06ba79",
+            "name": "Admin",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            },
+            "createdAt": "2021-10-11T11:07:19+00:00",
+            "updatedAt": "2024-09-18T04:12:09.770865+00:00"
+        },
+        {
+            "guid": "99f40e9c-aa71-47e3-b6a4-3de59fa2ba52",
+            "name": "Account Executive",
+            "description": "",
+            "rolePermissions": [],
+            "isActive": true,
+            "createdAt": "2023-08-22T20:09:22+00:00",
+            "updatedAt": "2024-06-24T13:29:27.79753+00:00"
+        }
+    ]
+}

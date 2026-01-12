@@ -1,0 +1,74 @@
+{
+    "start": 0,
+    "size": 5,
+    "totalPages": 2,
+    "totalRecords": 8,
+    "success": true,
+    "data": [
+        {
+            "action": "Update: task name changed",
+            "message": "Task name was changed to Confirm Billing Milestone - Construction Start. Note: ",
+            "changes": "{\"TaskName\": \"Confirm Billing Milestone - Construction Start\"}",
+            "updatedAt": "2024-09-05T18:56:07.651344+00:00",
+            "updatedByUser": {
+                "email": "Omar.Ferdous@smart-one.ca",
+                "designation": "Project Manager",
+                "isActive": true,
+                "guid": "0f5c88b4-d92d-4bd7-8262-79936feb82dc",
+                "name": "Omar Ferdous"
+            }
+        },
+        {
+            "action": "PRIORITY CHANGED",
+            "message": "Piority was set to <b>NORMAL</b>",
+            "changes": "{\"priority\": \"NORMAL\", \"updatedby\": \"93b442c1-46e4-4f83-bb73-78b65e86de10\", \"updated_at\": \"2023-02-13 19:30:06\"}",
+            "updatedAt": "2023-02-13T19:30:06+00:00",
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            }
+        },
+        {
+            "action": "PRIORITY CHANGED",
+            "message": "Piority was set to <b>MEDIUM</b>",
+            "changes": "{\"priority\": \"MEDIUM\", \"updatedby\": \"977dc074-08c1-4259-bab3-ca2a07089d1f\", \"updated_at\": \"2023-02-04 19:23:45\"}",
+            "updatedAt": "2023-02-04T19:23:45+00:00",
+            "updatedByUser": {
+                "email": "parvez@smart-one.ca",
+                "designation": "Admin",
+                "isActive": true,
+                "guid": "977dc074-08c1-4259-bab3-ca2a07089d1f",
+                "name": "Sirajum Parvez"
+            }
+        },
+        {
+            "action": "TASK ASSIGNMENT CHANGED",
+            "message": "Task was assigned to <b>Kiyan Jamal</b>",
+            "changes": "{\"assignedto\": \"96b7171a-fa42-4e96-be8f-174864f3cb87\", \"updated_at\": \"2022-08-17 20:24:52\"}",
+            "updatedAt": "2022-08-17T20:24:52+00:00",
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            }
+        },
+        {
+            "action": "TASK STATUS CHANGED",
+            "message": "Task status was changed to <b>COMPLETED</b>",
+            "changes": "{\"progress\": \"100\", \"updated_at\": \"2022-08-03 19:43:38\", \"criticality\": null, \"taskstatusid\": \"93987c45-3f99-4581-aa16-718704201fe5\"}",
+            "updatedAt": "2022-08-03T19:43:38+00:00",
+            "updatedByUser": {
+                "email": "harris@smart-one.ca",
+                "designation": "Director of Engineering",
+                "isActive": true,
+                "guid": "93b442c1-46e4-4f83-bb73-78b65e86de10",
+                "name": "Harris Siddiqui"
+            }
+        }
+    ]
+}

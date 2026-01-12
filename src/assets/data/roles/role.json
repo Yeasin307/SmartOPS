@@ -1,0 +1,97 @@
+{
+    "success": true,
+    "data": {
+        "guid": "9a68b36c-c634-4721-8077-691506a6d366",
+        "name": "Systems Analyst",
+        "description": "",
+        "rolePermissions": [
+            {
+                "permissionGuid": "5385cde1-d99b-4372-bf12-ad4dc7568547",
+                "permissionName": "ReadCompany"
+            },
+            {
+                "permissionGuid": "2cf8ae52-35af-4084-b55b-6fca888bb0d3",
+                "permissionName": "ReadCompanyType"
+            },
+            {
+                "permissionGuid": "e70b0d27-2f6e-4900-87e1-2c9f0fb322b2",
+                "permissionName": "ReadContact"
+            },
+            {
+                "permissionGuid": "ecdb75ae-c19a-4b81-9e1c-9d60d2045d72",
+                "permissionName": "ReadProjectType"
+            },
+            {
+                "permissionGuid": "28894e72-4ef2-46d3-b614-03bdd495f284",
+                "permissionName": "ReadTaskAdmin"
+            },
+            {
+                "permissionGuid": "0eca6c1c-c4d2-4357-a3e8-244355dadfe3",
+                "permissionName": "ReadAllProject"
+            },
+            {
+                "permissionGuid": "23e1838a-be6e-4b7f-92ef-91b474f47770",
+                "permissionName": "ReadTask"
+            },
+            {
+                "permissionGuid": "3fe6426e-db5f-49c1-8303-848d7ab937d1",
+                "permissionName": "CreateTask"
+            },
+            {
+                "permissionGuid": "36cc85f9-d428-4b71-bc71-627bb3c16436",
+                "permissionName": "UpdateTask"
+            },
+            {
+                "permissionGuid": "583a4103-ca39-47fa-987b-fd748030e578",
+                "permissionName": "AssignTaskOwner"
+            },
+            {
+                "permissionGuid": "41d36317-ad8e-451e-a1aa-422163dd4f4b",
+                "permissionName": "ReadUser"
+            },
+            {
+                "permissionGuid": "ff565627-c812-47c2-bd6e-90112a233f3b",
+                "permissionName": "ReadProjectTeam"
+            },
+            {
+                "permissionGuid": "ee9a2463-9d4c-475c-b954-0639378c3d66",
+                "permissionName": "ReadSla"
+            },
+            {
+                "permissionGuid": "af4a619a-172d-4c54-8029-fba11b3a4e3e",
+                "permissionName": "ReadSlaAdmin"
+            },
+            {
+                "permissionGuid": "815d554f-30ac-4e49-b6e8-357742bf991c",
+                "permissionName": "ReadHardware"
+            },
+            {
+                "permissionGuid": "8d367bda-0df2-4035-94ee-b0d92760f704",
+                "permissionName": "ReadIntegration"
+            },
+            {
+                "permissionGuid": "1a1c3e37-6282-4fd8-9cbc-4bbea163b93a",
+                "permissionName": "ReadExternalStakeholder"
+            },
+            {
+                "permissionGuid": "e6fec2ec-ccbf-4474-afa3-d0c67b6c0d86",
+                "permissionName": "ReadTaskWorkflow"
+            },
+            {
+                "permissionGuid": "573a544d-c393-4893-b65d-7137174864e4",
+                "permissionName": "ReadProjectContact"
+            },
+            {
+                "permissionGuid": "e417f1e5-31d7-4a1e-b12f-b64845fa48ea",
+                "permissionName": "ReadProjectHardware"
+            },
+            {
+                "permissionGuid": "9a73134d-4bb8-43ee-9f02-645782386bee",
+                "permissionName": "ReadProjectIntegration"
+            }
+        ],
+        "isActive": true,
+        "createdAt": "2023-10-19T19:46:15+00:00",
+        "updatedAt": "2024-02-27T15:45:55.400568+00:00"
+    }
+}

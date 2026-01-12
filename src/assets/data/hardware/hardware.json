@@ -1,0 +1,318 @@
+{
+    "success": true,
+    "data": [
+        {
+            "guid": "95b9b7f8-fb14-4feb-8f46-d64ddcd9e3ce",
+            "name": "Wall Pad",
+            "code": "HDW-0001",
+            "modelNumbers": [
+                "CIP-1000YW",
+                "AT-CIP-1000YW",
+                "AF-CIP-1000YW",
+                "700MW"
+            ],
+            "firmwareVersions": [
+                "Custom",
+                "Standard"
+            ],
+            "colors": [
+                "Standard"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:21:20+00:00",
+            "updatedAt": "2022-09-12T19:23:06+00:00"
+        },
+        {
+            "guid": "95b9b8a6-781e-40f2-a63f-ee6c0bb2f356",
+            "name": "Digital Door Lock",
+            "code": "HDW-0002",
+            "modelNumbers": [
+                "CDL-200P",
+                "CDL-200L",
+                "CDL-210P",
+                "CDL-210L",
+                "CDL-3BPR",
+                "TBD"
+            ],
+            "firmwareVersions": [
+                "MIFARE Classic",
+                "EV2",
+                "TBD"
+            ],
+            "colors": [
+                "Black-Silver",
+                "TBD",
+                "Black-Black",
+                "Blackbird Feather"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:23:14+00:00",
+            "updatedAt": "2023-07-13T14:49:01+00:00"
+        },
+        {
+            "guid": "95b9b9f2-4197-46be-a1a3-9359d643076e",
+            "name": "Concierge Phone",
+            "code": "HDW-0003",
+            "modelNumbers": [
+                "CDS-70M"
+            ],
+            "firmwareVersions": [
+                "Standard",
+                "Custom"
+            ],
+            "colors": [
+                "Standard"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:26:51+00:00",
+            "updatedAt": "2022-03-03T00:26:51+00:00"
+        },
+        {
+            "guid": "95b9bb6a-b868-435f-bd24-d4d7edaff682",
+            "name": "Doorbell Camera",
+            "code": "HDW-0005",
+            "modelNumbers": [
+                "DRC-41M",
+                "DRC-4CPN3"
+            ],
+            "firmwareVersions": [
+                "Standard"
+            ],
+            "colors": [
+                "Silver",
+                "Black"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:30:58+00:00",
+            "updatedAt": "2022-03-03T00:30:58+00:00"
+        },
+        {
+            "guid": "95b9be64-f41b-4629-ba79-2ef4651f0dfb",
+            "name": "Lobby Phone",
+            "code": "HDW-0008",
+            "modelNumbers": [
+                "DRC-L7FM",
+                "DRC-L7FMN"
+            ],
+            "firmwareVersions": [
+                "Standard",
+                "Custom"
+            ],
+            "colors": [
+                "Standard"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:39:17+00:00",
+            "updatedAt": "2022-09-13T23:26:38+00:00"
+        },
+        {
+            "guid": "95b9c3fe-0761-41bb-a4a1-00f7a19729c9",
+            "name": "Zigbee Thermostat",
+            "code": "HDW-0010",
+            "modelNumbers": [
+                "ST880",
+                "ST898ZBR"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Black",
+                "White"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:54:56+00:00",
+            "updatedAt": "2023-02-17T15:11:15+00:00"
+        },
+        {
+            "guid": "95b9c487-b4e6-499c-b0fb-b35eaaeb47b5",
+            "name": "Main Lobby Phone",
+            "code": "HDW-0011",
+            "modelNumbers": [
+                "CIOT-L220K"
+            ],
+            "firmwareVersions": [
+                "Standard"
+            ],
+            "colors": [
+                "Standard"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:56:27+00:00",
+            "updatedAt": "2022-03-05T12:47:30+00:00"
+        },
+        {
+            "guid": "97ece90c-6102-4fa5-bc2b-ff7b9a08b5c7",
+            "name": "Smart Zigbee Light Switch 3.0",
+            "code": "HDW-0012",
+            "modelNumbers": [
+                "DG15S-1BW",
+                "DG6HD-1BW",
+                "DD00R-DL",
+                "DD0SR-DL",
+                "DG15A-1BW",
+                "DG3HL-1BW",
+                "ZSTLR-1HW"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "White"
+            ],
+            "isActive": true,
+            "createdAt": "2022-12-07T18:29:39+00:00",
+            "updatedAt": "2023-04-20T17:54:50+00:00"
+        },
+        {
+            "guid": "98b1a7e9-3c4c-498d-8c27-31d09a5ef252",
+            "name": "Barrier-free bracket for Wall Pad",
+            "code": "HDW-0013",
+            "modelNumbers": [
+                "WPBRK-1000"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Black"
+            ],
+            "isActive": true,
+            "createdAt": "2023-03-15T13:45:37+00:00",
+            "updatedAt": "2023-03-15T13:45:37+00:00"
+        },
+        {
+            "guid": "99790380-0131-4156-92a2-bf804a50a5f9",
+            "name": "Barrier-free bracket for Secondary Lobby Phone",
+            "code": "HDW-0014",
+            "modelNumbers": [
+                "LPBRK-001"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Black"
+            ],
+            "isActive": true,
+            "createdAt": "2023-06-22T16:11:28+00:00",
+            "updatedAt": "2023-06-22T16:11:28+00:00"
+        },
+        {
+            "guid": "997903cb-7640-4807-9015-894b8a797abb",
+            "name": "Rain-shield for Secondary Lobby Phone",
+            "code": "HDW-0015",
+            "modelNumbers": [
+                "LPRS-001"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Clear"
+            ],
+            "isActive": true,
+            "createdAt": "2023-06-22T16:12:17+00:00",
+            "updatedAt": "2023-06-22T16:12:17+00:00"
+        },
+        {
+            "guid": "95b9bc0c-3e94-4f8d-a656-d83c21b01ade",
+            "name": "Flood Detector",
+            "code": "HDW-0007",
+            "modelNumbers": [
+                "FLZB1-ECO",
+                "SS901ZB"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "White"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:32:44+00:00",
+            "updatedAt": "2024-03-28T17:43:39.424177+00:00"
+        },
+        {
+            "guid": "9b60a2d4-b6ea-49c7-b7de-a6d2769deec9",
+            "name": "Intercom",
+            "code": "HWD-016",
+            "modelNumbers": [
+                "CIP-D21YS"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Dark Grey"
+            ],
+            "notes": "Audio and video intercom unit to call concierge",
+            "isActive": true,
+            "createdAt": "2024-04-16T13:00:27.500137+00:00",
+            "updatedAt": "2024-04-16T13:02:11.228789+00:00"
+        },
+        {
+            "guid": "95b9c154-eefe-49c4-ab07-fbe893734c86",
+            "name": "Smart Zigbee Light Switches 1.2",
+            "code": "HDW-0009",
+            "modelNumbers": [
+                "DL15S-1BZ",
+                "DL6HD-1BZ",
+                "DD0SR-DLZ",
+                "DD00R-DLZ",
+                "Inovelli Blue Smart Dimmer VZM31-SN",
+                "Inovelli Auxiliary Remote AUX01"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "White"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:47:30+00:00",
+            "updatedAt": "2024-06-14T14:57:13.147982+00:00"
+        },
+        {
+            "guid": "95b9ba96-6933-432f-892b-a8cb7a36c22f",
+            "name": "Motion Sensor",
+            "code": "HDW-0004",
+            "modelNumbers": [
+                "IS335",
+                "CPA-0212",
+                "PIRZB1-ECO (Wireless)"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "Standard"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:28:39+00:00",
+            "updatedAt": "2024-10-22T21:08:09.22136+00:00"
+        },
+        {
+            "guid": "95b9bb9d-a0af-4f62-ae81-9216e6101355",
+            "name": "Door Contacts",
+            "code": "HDW-0006",
+            "modelNumbers": [
+                "SD-70",
+                "SD-80",
+                "SS912BZ (Wireless)",
+                "RCL-3434L",
+                "RCL-7810"
+            ],
+            "firmwareVersions": [
+                "N/A"
+            ],
+            "colors": [
+                "White",
+                "Brown"
+            ],
+            "isActive": true,
+            "createdAt": "2022-03-03T00:31:31+00:00",
+            "updatedAt": "2025-03-20T18:55:03.182212+00:00"
+        }
+    ]
+}

@@ -1,0 +1,291 @@
+{
+    "success": true,
+    "data": [
+        {
+            "projectInformation": {
+                "projectStartDate": "2021-08-24",
+                "propSignDate": "2021-08-24",
+                "constructionStartDate": "2022-04-01",
+                "firstOccupancyDate": "2025-12-01",
+                "stagedProjectStartDate": "2021-08-24",
+                "stagedConstructionStartDate": "2022-04-01",
+                "stagedFirstOccupancyDate": "2025-12-01",
+                "totalTowers": 1,
+                "totalUnits": 101,
+                "billableUnits": 101,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": true,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "95b79cce-bb37-46bc-95ff-7ee635bcf9cc",
+            "projectNumber": "21040001",
+            "communityName": "East Pointe",
+            "stage": "Installation"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2024-01-31",
+                "propSignDate": "2023-04-13",
+                "constructionStartDate": "2025-09-15",
+                "firstOccupancyDate": "2028-01-31",
+                "stagedProjectStartDate": "2024-01-31",
+                "stagedConstructionStartDate": "2025-09-15",
+                "stagedFirstOccupancyDate": "2028-01-31",
+                "totalTowers": 1,
+                "totalUnits": 611,
+                "billableUnits": 611,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": true,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": true,
+            "guid": "995b3b7d-df5f-4ae5-9eb8-8b653674542f",
+            "projectNumber": "23077003",
+            "communityName": "Everston",
+            "stage": "Construction"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2027-06-01",
+                "propSignDate": "2024-05-06",
+                "constructionStartDate": "2028-06-01",
+                "firstOccupancyDate": "2032-12-01",
+                "stagedProjectStartDate": "2027-06-01",
+                "stagedConstructionStartDate": "2028-06-01",
+                "stagedFirstOccupancyDate": "2032-12-01",
+                "totalTowers": 4,
+                "totalUnits": 2400,
+                "billableUnits": 2400,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "df99e216-e235-434b-9132-922ca1b33f3b",
+            "projectNumber": "24097002",
+            "communityName": "Bayly St W",
+            "stage": "Not_Started"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-09-01",
+                "propSignDate": "2024-05-06",
+                "constructionStartDate": "2026-01-01",
+                "firstOccupancyDate": "2029-09-01",
+                "stagedProjectStartDate": "2025-09-01",
+                "stagedConstructionStartDate": "2026-03-02",
+                "stagedFirstOccupancyDate": "2029-09-01",
+                "totalTowers": 2,
+                "totalUnits": 1298,
+                "billableUnits": 1299,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "d623c58e-25ac-4d96-b15d-76ed031bd44c",
+            "projectNumber": "24097003",
+            "communityName": "190 Westney Rd",
+            "stage": "Design"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-09-01",
+                "propSignDate": "2024-05-06",
+                "constructionStartDate": "2026-06-01",
+                "firstOccupancyDate": "2030-01-01",
+                "stagedProjectStartDate": "2025-09-01",
+                "stagedConstructionStartDate": "2026-06-01",
+                "stagedFirstOccupancyDate": "2030-01-01",
+                "totalTowers": 2,
+                "totalUnits": 1200,
+                "billableUnits": 1200,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "43e3c70c-8901-47be-a863-bbdd29f378a9",
+            "projectNumber": "24097005",
+            "communityName": "493 Bayly St",
+            "stage": "Design"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2024-07-12",
+                "propSignDate": "2025-01-31",
+                "constructionStartDate": "2023-12-30",
+                "firstOccupancyDate": "2028-01-30",
+                "stagedProjectStartDate": "2024-07-12",
+                "stagedConstructionStartDate": "2024-11-15",
+                "stagedFirstOccupancyDate": "2028-01-30",
+                "totalTowers": 1,
+                "totalUnits": 864,
+                "billableUnits": 864,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "b71d5030-eda9-4f8a-ae65-4869bebfb26a",
+            "projectNumber": "24099001",
+            "communityName": "Forma East Tower",
+            "stage": "Construction"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2024-08-14",
+                "propSignDate": "2024-03-27",
+                "constructionStartDate": "2024-06-01",
+                "firstOccupancyDate": "2025-04-28",
+                "stagedProjectStartDate": "2024-08-14",
+                "stagedConstructionStartDate": "2024-12-18",
+                "stagedFirstOccupancyDate": "2025-04-28",
+                "totalTowers": 1,
+                "totalUnits": 90,
+                "billableUnits": 90,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "e81115fa-6949-4a1f-a3c7-7e020e86b1db",
+            "projectNumber": "24094003",
+            "communityName": "Meadow Vista Legacy (Building 2000)",
+            "stage": "Active_Occupancy"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2024-08-19",
+                "propSignDate": "2024-08-19",
+                "constructionStartDate": "2024-07-01",
+                "firstOccupancyDate": "2026-02-02",
+                "stagedProjectStartDate": "2024-08-19",
+                "stagedConstructionStartDate": "2025-02-18",
+                "stagedFirstOccupancyDate": "2026-02-02",
+                "totalTowers": 1,
+                "totalUnits": 80,
+                "billableUnits": 80,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "8e908214-1d8b-4d01-ae40-efc8655cdbc1",
+            "projectNumber": "24084002",
+            "communityName": "Trinity Gate - The Castilo",
+            "stage": "Construction"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-08-04",
+                "propSignDate": "2024-09-24",
+                "constructionStartDate": "2026-08-03",
+                "firstOccupancyDate": "2027-09-01",
+                "stagedProjectStartDate": "2025-08-04",
+                "stagedConstructionStartDate": "2026-08-03",
+                "stagedFirstOccupancyDate": "2027-09-01",
+                "totalTowers": 1,
+                "totalUnits": 155,
+                "billableUnits": 155,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "2806fad2-a7a7-42d9-8edf-aa27850add6a",
+            "projectNumber": "24106001",
+            "communityName": "914 Bathurst",
+            "stage": "Design"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2026-09-30",
+                "propSignDate": "2024-09-24",
+                "constructionStartDate": "2027-01-15",
+                "firstOccupancyDate": "2028-09-01",
+                "stagedProjectStartDate": "2026-09-30",
+                "stagedConstructionStartDate": "2027-02-02",
+                "stagedFirstOccupancyDate": "2028-09-01",
+                "totalTowers": 1,
+                "totalUnits": 60,
+                "billableUnits": 60,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "c733ff05-c51b-4b37-9c60-e8b3a3dc263e",
+            "projectNumber": "24106002",
+            "communityName": "429 Walmer",
+            "stage": "Not_Started"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-09-01",
+                "propSignDate": "2024-11-29",
+                "constructionStartDate": "2027-05-03",
+                "firstOccupancyDate": "2030-04-01",
+                "stagedProjectStartDate": "2025-09-01",
+                "stagedConstructionStartDate": "2027-05-03",
+                "stagedFirstOccupancyDate": "2030-04-01",
+                "totalTowers": 2,
+                "totalUnits": 666,
+                "billableUnits": 666,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "805a9436-257a-43fd-861b-ada7bbe4a7e8",
+            "projectNumber": "24097006",
+            "communityName": "North Harwood Towers",
+            "stage": "Design"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-09-01",
+                "propSignDate": "2024-11-29",
+                "constructionStartDate": "2026-06-01",
+                "firstOccupancyDate": "2029-05-01",
+                "stagedProjectStartDate": "2025-09-01",
+                "stagedConstructionStartDate": "2026-06-01",
+                "stagedFirstOccupancyDate": "2029-05-01",
+                "totalTowers": 2,
+                "totalUnits": 548,
+                "billableUnits": 548,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": false,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": false,
+            "guid": "68248e3b-13ea-4e9e-9fbb-0810faae12b9",
+            "projectNumber": "24097007",
+            "communityName": "154 Rossland Road East",
+            "stage": "Design"
+        },
+        {
+            "projectInformation": {
+                "projectStartDate": "2025-06-27",
+                "constructionStartDate": "2025-01-01",
+                "firstOccupancyDate": "2027-12-01",
+                "finalOccupancyDate": "2028-07-07",
+                "stagedProjectStartDate": "2025-06-27",
+                "stagedConstructionStartDate": "2025-11-17",
+                "stagedFirstOccupancyDate": "2027-12-01",
+                "totalTowers": 1,
+                "totalUnits": 314,
+                "billableUnits": 314,
+                "defaultFirstOccupancy": false,
+                "defaultFinalOccupancy": true,
+                "lastModifiedHistory": {}
+            },
+            "tasksNotAssigned": true,
+            "guid": "1ab30afc-8ea4-4298-819c-02f55c4375de",
+            "projectNumber": "25026009",
+            "communityName": "Thompson Towers (Thompson Tower 3)",
+            "stage": "Construction"
+        }
+    ]
+}

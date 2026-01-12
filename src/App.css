@@ -1,0 +1,742 @@
+.fp-container {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: #ffffff;
+  z-index: 1000;
+}
+
+.fp-container .fp-loader {
+  top: 30%;
+  left: 48%;
+  /* z-index: 1000; */
+  position: absolute;
+}
+
+.fp-ajux-loader {
+  top: 200px;
+  left: 50%;
+  width: 50px;
+  height: 50px;
+  z-index: 10;
+  position: absolute;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modal-dialog,
+.modal-content {
+  /* 80% of window height */
+  max-height: 90%;
+}
+
+.modal-body {
+  /* 100% = dialog height, 120px = header + footer */
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.min-height-100 {
+  min-height: 100%;
+}
+
+.company-create {
+  /* background: #F0FFFF;
+  border-radius: 3%; */
+  color: cadetblue;
+}
+
+.permissionBox {
+  max-height: 550px;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: #fafafa;
+}
+
+a[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  top: -100%;
+  left: 0;
+  background-color: chocolate;
+}
+
+.tooltip-custom {
+  position: relative;
+  /* making the .tooltip span a container for the tooltip text */
+  border-bottom: 1px dashed #000;
+  /* little indicater to indicate it's hoverable */
+}
+
+.tooltip-custom:before {
+  content: attr(data-text);
+  /* here's the magic */
+  position: absolute;
+
+  /* vertically center */
+  top: 50%;
+  transform: translateY(-50%);
+
+  /* move to right */
+  right: 100%;
+  margin-right: 15px;
+  /* and add a small left margin */
+
+  /* basic styles */
+  width: 200px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+
+  display: none;
+  /* hide by default */
+}
+
+.tooltip-custom:hover:before {
+  display: block;
+}
+
+.tooltip-custom.left:before {
+  /* reset defaults */
+  right: initial;
+  margin: initial;
+
+  /* set new values */
+  right: 100%;
+  margin-right: 15px;
+}
+
+.tooltip-custom:after {
+  content: "";
+  position: absolute;
+
+  /* position tooltip correctly */
+  right: 100%;
+  margin-right: -5px;
+
+  /* vertically center */
+  top: 50%;
+  transform: translateY(-50%);
+
+  /* the arrow */
+  border: 10px solid #000;
+  border-color: transparent black transparent transparent;
+
+  display: none;
+}
+
+.tooltip-custom:hover:before,
+.tooltip-custom:hover:after {
+  display: block;
+}
+
+.borderless td,
+.borderless th {
+  border: none;
+}
+
+.btn-circle.btn-sm {
+  width: 30px;
+  height: 30px;
+  padding: 6px 0px;
+  border-radius: 15px;
+  font-size: 8px;
+  text-align: center;
+}
+
+.btn-circle.btn-md {
+  width: 50px;
+  height: 50px;
+  padding: 7px 10px;
+  border-radius: 25px;
+  font-size: 10px;
+  text-align: center;
+}
+
+.btn-circle.btn-xl {
+  width: 70px;
+  height: 70px;
+  padding: 10px 16px;
+  border-radius: 35px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.btn-circle.btn-xs {
+  width: 20px;
+  height: 20px;
+  padding: 1px 2px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.input-bottom {
+  border-top-style: hidden;
+  border-right-style: hidden;
+  border-left-style: hidden;
+  border-bottom-style: groove;
+}
+
+.no-outline:focus {
+  outline: none;
+}
+
+.task-modal {
+  width: 80vw;
+  max-width: 80vw;
+}
+
+.block {
+  height: 20px;
+  width: 100px;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.datepicker-borderless fieldset {
+  border: none;
+}
+
+.datepicker-borderless input {
+  text-align: right;
+  color: dodgerblue;
+  font-size: .85rem;
+  padding: 0px;
+  margin: 0px;
+}
+
+.datepicker-borderless-inline input {
+  display: block;
+  text-align: left !important;
+  border: none !important;
+  cursor: pointer;
+  color: dodgerblue;
+  border-bottom: 4px dotted dodgerblue;
+  padding-top: 6px;
+}
+
+.datepicker-subtask {
+  display: block;
+  text-align: center !important;
+  border-top-style: hidden;
+  border-right-style: hidden;
+  border-left-style: hidden;
+  border-bottom-style: groove;
+}
+
+.datepicker-subtask input {
+  display: block;
+  border: none;
+  cursor: pointer;
+}
+
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
+
+.subtask-window {
+  /* min-height: 300px; */
+  margin: 0px;
+  padding: 0px;
+  overflow: visible;
+}
+
+.dlink {
+  text-decoration: none !important;
+  color: #03a9f3 !important;
+}
+
+.data-table-extensions-filter {
+  border: 1px solid lightgray;
+  border-radius: 50px;
+  padding: 3px 5px;
+  width: 70%;
+}
+
+.first {
+  padding-right: 10px !important;
+}
+
+.filter-text {
+  border: none !important;
+  width: 80%;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.highlightRed {
+  background:
+    linear-gradient(to top right, #0000 50%, red 50.1%) top right/50px 50px no-repeat,
+    black;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.highlightAmber {
+  background:
+    linear-gradient(to top right, #0000 50%, orange 50.1%)top right/50px 50px no-repeat,
+    black;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.text-splitter {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+  white-space: normal;
+  width: 90%;
+  padding: 25px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #f9f9f9;
+  min-width: 120px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  /* padding: 12px 16px; */
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown:hover {
+  cursor: pointer;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.task-disabled {
+  background-color: aliceblue;
+  opacity: 0.3;
+}
+
+.notification-top-bar {
+  position: relative;
+  left: 0;
+  height: 40px;
+  line-height: 40px;
+  width: 100%;
+  border-radius: 2px;
+  background: #d9534f;
+  text-align: center;
+  color: #FFFFFF;
+  font-family: sans-serif;
+  font-weight: lighter;
+  font-size: 18px;
+  z-index: 10;
+  margin: 10px;
+}
+
+.notification-top-bar p {
+  padding: 0;
+  margin: 0;
+}
+
+.notification-top-bar p a {
+  padding: 5px 10px;
+  border-radius: 3px;
+  background: #FFF;
+  color: #1ABC9C;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-screen-right {
+  overflow: auto;
+  height: 90vh;
+}
+
+/* .project-screen-right thead th {
+  position: sticky;
+  top: 0;
+  background-color: #FFF;
+}
+
+.project-screen-right tbody tr {
+  left: 0;
+} */
+
+.project-screen-left {
+  overflow: auto;
+  height: 972px;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+/* handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* buttons */
+::-webkit-scrollbar-button:single-button {
+  background-color: white;
+  display: block;
+  background-size: 8px;
+  background-repeat: no-repeat;
+}
+
+/* up */
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+  height: 8px;
+  width: 8px;
+  background-position: center 2px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(96, 96, 96)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(112, 112, 112)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:active {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(128, 128, 128)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+/* down */
+::-webkit-scrollbar-button:single-button:vertical:increment {
+  height: 8px;
+  width: 8px;
+  background-position: center 2px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(96, 96, 96)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:hover {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(112, 112, 112)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:active {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(128, 128, 128)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+/* left */
+::-webkit-scrollbar-button:single-button:horizontal:decrement {
+  height: 8px;
+  width: 8px;
+  background-position: 2px center;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(96, 96, 96)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement:hover {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(112, 112, 112)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement:active {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(128, 128, 128)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+/* right */
+::-webkit-scrollbar-button:single-button:horizontal:increment {
+  height: 8px;
+  width: 8px;
+  background-position: 2px center;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(96, 96, 96)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment:hover {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(112, 112, 112)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment:active {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' fill='rgb(128, 128, 128)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+.sharepoint {
+  position: relative;
+}
+
+.sharepoint-add {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 18px;
+  width: 20px;
+  height: 20px;
+  line-height: 20px;
+  color: black;
+  background-color: yellow;
+  text-align: center;
+  border-radius: 50%;
+}
+
+.popup-width {
+  width: 300px;
+}
+
+.img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-circle.btn-sm {
+  width: 30px;
+  height: 30px;
+  padding: 6px 0px;
+  border-radius: 15px;
+  font-size: 8px;
+  text-align: center;
+}
+
+.btn-circle.btn-md {
+  width: 50px;
+  height: 50px;
+  padding: 7px 10px;
+  border-radius: 25px;
+  font-size: 10px;
+  text-align: center;
+}
+
+.btn-circle.btn-xl {
+  width: 70px;
+  height: 70px;
+  padding: 10px 16px;
+  border-radius: 35px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.task-block {
+  border-left: 1px solid #DCDCDC;
+}
+
+.task-block input {
+  padding: 0px;
+  margin: 0px;
+}
+
+.task-block fieldset {
+  border: none;
+}
+
+.ql-editor {
+  min-height: 100px;
+  font-size: 18px;
+}
+
+.logo-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+  padding: 10px;
+}
+
+.word-wrap {
+  white-space: initial;
+  text-align: justify;
+}
+
+.notification-box {
+  max-height: 60vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.notification-box::-webkit-scrollbar {
+  display: none;
+}
+
+.notification-box-unseen {
+  background-color: #DCDCDC;
+  border-radius: 5px;
+  font-weight: bold;
+  padding-left: 5px;
+  border-bottom: 1px #555;
+  min-height: 80px;
+}
+
+.notification-box-viewed {
+  background-color: #FFF;
+  border-radius: 5px;
+  border-bottom: 1px #555;
+  min-height: 80px;
+}
+
+input:-moz-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+input::-moz-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+input:-ms-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+input::-ms-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+input::-webkit-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+input::placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea:-moz-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea::-moz-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea:-ms-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea::-ms-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea::-webkit-input-placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+textarea::placeholder {
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+select,
+option {
+  /* white-space: nowrap; */
+  /* overflow: hidden; */
+  text-overflow: ellipsis;
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+.horizontal-line::before,
+.horizontal-line::after {
+  content: "";
+  display: inline-block;
+  width: 150px;
+  height: 3px;
+  position: relative;
+  vertical-align: middle;
+  background-color: #333;
+}
+
+.horizontal-line::before {
+  right: 0.5em;
+  margin-left: -50%;
+}
+
+.horizontal-line::after {
+  left: 0.5em;
+  margin-right: -50%;
+}
+
+.react-datepicker__month-dropdown-container--scroll {
+  margin-right: 20px !important;
+}
+
+.MuiDrawer-paper {
+  background-color: #343a40 !important;
+}
+
+/* @media only screen and (min-width: 1500px) {
+  .MuiListItemIcon-root {
+    min-width: 40px !important;
+  }
+
+  .MuiTypography-root {
+    font-size: 14px !important;
+  }
+} */
+
+.phone-custom-input input {
+  border: none;
+  outline: none;
+}
+
+.sla-tabs .Mui-selected {
+  outline: none;
+}
+
+.mui-datepicker-padding input {
+  padding: 8px;
+}
+
+.mui-datepicker-padding-subtask input {
+  padding: 4px;
+}
+
+.dashboard-clip-path {
+  height: 100% !important;
+  width: 100% !important;
+  -webkit-clip-path: polygon(100% 0, 50% 0, 100% 100%);
+  clip-path: polygon(100% 0, 50% 0, 100% 100%);
+}
+
+.font-sm {
+  font-size: 12px;
+}
+
+.manual-task input {
+  padding: 8px;
+}
